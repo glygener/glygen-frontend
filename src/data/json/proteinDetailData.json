@@ -6,15 +6,15 @@
   },
   "glycoeffect": {
     "n-glyco-sequon-loss": { 
-      "text": "N-loss",
+      "text": "N-sequon loss",
       "color": "red"
     },
     "n-glyco-sequon-gain": {
-        "text": "N-gain",
+        "text": "N-sequon gain",
         "color": "green"
     },
       "o-glyco-site-loss": {
-      "text": "O-loss",
+      "text": "O-site loss",
       "color": "orange"
     }
   }

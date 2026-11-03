@@ -75,7 +75,7 @@ import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import Switch from '@mui/material/Switch';
 import FormControlLabel from '@mui/material/FormControlLabel';
 import proteinDetailData from "../data/json/proteinDetailData.json";
-import Badge from '@mui/material/Badge';
+import Badge from 'react-bootstrap/Badge';
 
 const SimpleHelpTooltip = (props) => {
   const { data } = props;
@@ -1611,19 +1611,19 @@ function formatNamesDataBasedOnType(data, type) {
         };
       },
       formatter: (value, row) => (
-        <div className="ps-5">
+        <div>
           {value && value.map((gleff, index) => (
-            <div key={index}>
-              <Badge badgeContent={glycoEffect[gleff].text}
-                sx={{
-                  '& .MuiBadge-badge': {
+            <div key={index} className="pt-1">
+              <Badge pill text="undefined" bg="undefined"
+                style={{
                     backgroundColor: `${glycoEffect[gleff].color}`,
                     color: "white",
-                    padding: "10px",
-                    fontSize: "inherit"
-                  },
+                    fontSize: "inherit",
+                    fontWeight: "400"
                 }}
-              />
+              >
+                {glycoEffect[gleff].text}
+              </Badge>
             </div>
           ))}
         </div>
