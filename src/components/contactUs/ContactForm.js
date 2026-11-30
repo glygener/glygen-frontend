@@ -131,7 +131,7 @@ const ContactForm = (props) => {
 
   // Allows to type in only text and "-".
   const onlyText = (e) => {
-    e.target.value = e.target.value.replace(/[^a-zA-Z-]/g, "");
+    e.target.value = e.target.value.replace(/[^a-zA-Z- ]/g, "");
   };
 
   return (
