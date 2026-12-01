@@ -181,6 +181,7 @@ const ContactForm = (props) => {
               </FormHelperText>
             )}
           </Col>
+          // Dummy Last name column so that on resizing page all the fields are arranged properly. 
           <Col sm={0} md={0} lg={0} 
             style={{ marginBottom: "15px",
                 width: '0px',

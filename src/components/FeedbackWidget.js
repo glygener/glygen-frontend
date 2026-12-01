@@ -53,13 +53,6 @@ const FeedbackWidget = (props) => {
     let firstName = fname;
     let lastName = "";
 
-    let temp = fname.trim();
-    let index = temp.indexOf(" ");
-    if (index > 0){
-      firstName = temp.substring(0, index);
-      lastName = temp.substring(index+1).trim();
-    }
-
     const formData = {
       fname: firstName,
       lname: lastName,
