@@ -66,6 +66,21 @@
       "title": "Expression Disease",
       "url": "https://wiki.glygen.org/index.php/Protein_details/Expression_disease"
     },
+    "metal_binding": {
+      "urlText": "",
+      "text": "The Metal Binding section displays interactions between protein residues and metal ions. Each row represents a metal ligand and its associated binding site(s). Ligand names are shown with their corresponding ChEBI identifiers and links to the related ChEBI entries.",
+      "title": "Metal Binding",
+      "url": ""
+    },
+    "domain": {
+      "urlText": "",
+      "text": "The Domain section shows functional regions within the protein sequence. Toggle GlycoLens to display all annotated domains or only those associated with glycosylation sites. Annotations include domains, sequence motifs, and DNA-binding regions.",
+      "title": "Domain",
+      "url": ""
+    },
+    "glycolens": {
+      "text": "Toggle the view to show all data or only data that overlaps a glycosite."
+    },
     "glycation": {
       "urlText": "Read more...",
       "text": "The Glycation section provides a detailed list of sites with non-enzymatic, covalently linked glycans, including the type of attachment and the location on the amino acid sequence.",

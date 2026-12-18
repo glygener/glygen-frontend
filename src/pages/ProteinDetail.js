@@ -1,5 +1,5 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
-import React, { useState, useEffect, useReducer, useContext } from "react";
+import React, { useState, useEffect, useReducer, useContext, useRef } from "react";
 import { getProteinDetail } from "../data/protein";
 import { useParams, useNavigate, useLocation } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -72,6 +72,10 @@ import GlyGenNotificationContext from "../components/GlyGenNotificationContext.j
 import { addIDsToStore } from "../data/idCartApi"
 import CollapsableTextArray from "../components/CollapsableTextArray";
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
+import Switch from '@mui/material/Switch';
+import FormControlLabel from '@mui/material/FormControlLabel';
+import proteinDetailData from "../data/json/proteinDetailData.json";
+import Badge from 'react-bootstrap/Badge';
 
 const SimpleHelpTooltip = (props) => {
   const { data } = props;
@@ -91,6 +95,8 @@ const glycanStrings = stringConstants.glycan.common;
 const proteinStrings = stringConstants.protein.common;
 const biomarkerStrings = stringConstants.biomarker.common;
 const proteinDirectSearch = stringConstants.protein.direct_search;
+const domainAnnType = proteinDetailData.domain_ann_type;
+const glycoEffect = proteinDetailData.glycoeffect;
 
 const items = [
   { label: stringConstants.sidebar.general.displayname, id: "General" },
@@ -112,6 +118,14 @@ const items = [
     id: "Names",
   },
   { label: stringConstants.sidebar.function.displayname, id: "Function" },
+  {
+    label: "Metal Binding",
+    id: "Metal-Binding",
+  },
+  {
+    label: "Domain",
+    id: "Domain",
+  },
   { label: stringConstants.sidebar.sequence.displayname, id: "Sequence" },
   {
     label: stringConstants.sidebar.snv.displayname,
@@ -326,6 +340,7 @@ const ProteinDetail = (props) => {
   const [sideBarData, setSidebarData] = useState(items);
   const [glycosylationPredicted, setGlycosylationPredicted] = useState([]);
   const [glycosylationMining, setGlycosylationMining] = useState([]);
+  const [metalBinding, setMetalBinding] = useState([]);
   const [glycosylationWithImage, setGlycosylationWithImage] = useState([]);
   const [glycosylationWithImageTotal, setGlycosylationWithImageTotal] = useState(undefined);
   const [glycosylationWithoutImageTotal, setGlycosylationWithoutImageTotal] = useState(undefined);
@@ -415,6 +430,10 @@ const ProteinDetail = (props) => {
     mutation: false,
     n_link_glycosylation: false,
     o_link_glycosylation: false,
+    n_glyco_sequon_gain: false,
+    n_glyco_sequon_loss: false,
+    o_glyco_site_loss: false,
+    snv_non_glyco: false,
     phosphorylation: false,
     glycation: false,
     text_search: false,
@@ -462,6 +481,7 @@ const ProteinDetail = (props) => {
   const [sequenceFeatures, setSequenceFeatures] = useState(undefined);
   const {showTotalCartIdsNotification} = useContext(GlyGenNotificationContext);
 
+  const [glycoLens, setGlycoLens] = useState(false);
 
   useEffect(() => {
     setNonExistent(null);
@@ -523,6 +543,12 @@ const ProteinDetail = (props) => {
         }
         if (!detailDataTemp.glycation || detailDataTemp.glycation.length === 0) {
           newSidebarData = setSidebarItemState(newSidebarData, "Glycation", true);
+        }
+        if (!detailDataTemp.binding_sites || detailDataTemp.binding_sites.length === 0) {
+          newSidebarData = setSidebarItemState(newSidebarData, "Metal-Binding", true);
+        }
+        if (!detailDataTemp.domain_list || detailDataTemp.domain_list.length === 0) {
+          newSidebarData = setSidebarItemState(newSidebarData, "Domain", true);
         }
         if (!detailDataTemp.gene || detailDataTemp.gene.length === 0) {
           newSidebarData = setSidebarItemState(newSidebarData, "Names", true);
@@ -694,6 +720,31 @@ const ProteinDetail = (props) => {
           setGlycosylationMining(mining);
           setGlycosylationTabSelected(selectTab);
           
+        }
+
+        if (data.binding_sites) {
+          let bind_sites = [];
+          let map = new Map();
+          for (let i = 0; i < data.binding_sites.length > 0; i++) {
+            let temp = map.has(data.binding_sites[i].ligand + data.binding_sites[i].ligand_label) ? map.get(data.binding_sites[i].ligand + data.binding_sites[i].ligand_label) : data.binding_sites[i];
+            if (temp.ligand_merge === undefined) {
+              temp.ligand_merge = temp.ligand + temp.ligand_label;
+              temp.sites = [];
+              map.set(temp.ligand_merge, temp)
+              bind_sites.push(temp)
+            }
+            
+            for (let j = 0; j <  data.binding_sites[i].evidence.length; j++) {
+              let evTemp = data.binding_sites[i].evidence[j];
+              const isNotPresent = !temp.evidence.some(ev => ev.id === evTemp.id);
+              if (isNotPresent) {
+                temp.evidence.push(evTemp);
+              }
+
+            }
+            temp.sites.push({position: data.binding_sites[i].start_pos, amino_acid: data.binding_sites[i].start_aa})
+          }
+          setMetalBinding(bind_sites);
         }
 
         if (data.section_stats) {
@@ -909,6 +960,37 @@ const ProteinDetail = (props) => {
         }
 
         if (data.sequence_features) {
+          let sites_snv_non_glyco = undefined;
+          if (data.sequence_features.snv_sites) {
+            for (let i = 0; i < data.sequence_features.snv_sites.length; i++) {
+              let site = data.sequence_features.snv_sites[i];
+              let add = true;
+
+              if (data.sequence_features.sites_with_n_glyco_sequon_gain && 
+                data.sequence_features.sites_with_n_glyco_sequon_gain.length > 0 &&
+                data.sequence_features.sites_with_n_glyco_sequon_gain.includes(site)) {                
+                add = false;
+              }
+              if (data.sequence_features.sites_with_n_glyco_sequon_loss && 
+                data.sequence_features.sites_with_n_glyco_sequon_loss.length > 0 &&
+                data.sequence_features.sites_with_n_glyco_sequon_loss.includes(site)) {                
+                add = false;
+              }
+              if (data.sequence_features.sites_with_o_glyco_site_loss && 
+                data.sequence_features.sites_with_o_glyco_site_loss.length > 0 && 
+                data.sequence_features.sites_with_o_glyco_site_loss.includes(site)) {                
+                add = false;
+              }
+
+              if (add) {
+                if (!sites_snv_non_glyco) {
+                  sites_snv_non_glyco = []
+                }
+                sites_snv_non_glyco.push(site);
+              }
+            }
+          }
+          data.sequence_features.sites_snv_non_glyco = sites_snv_non_glyco;
           setSequenceFeatures(data.sequence_features)
         }
 
@@ -1014,8 +1096,11 @@ const ProteinDetail = (props) => {
     snv,
     refseq,
     mutagenesis,
+    domain_list,
+    binding_sites,
     phosphorylation,
     glycation,
+    lectin_list,
     disease,
     sequence,
     go_annotation,
@@ -1230,7 +1315,7 @@ function formatNamesDataBasedOnType(data, type) {
           </span>
         ) : (<LineTooltip text="View siteview details">
               <Link to={`${routeConstants.siteview}${id}/${row.start_pos}`}>
-                {row.residue}
+                {row.residue || row.start_aa}
                 {row.start_pos}
               </Link>
             </LineTooltip>)
@@ -1240,9 +1325,30 @@ function formatNamesDataBasedOnType(data, type) {
       // formatter: (value, row) => (
       //   <LineTooltip text="View siteview details">
       //     <Link to={`${routeConstants.siteview}${id}/${row.start_pos}`}>
-      //       {row.residue} {row.start_pos}
+      //       {row.residue || row.start_aa} {row.start_pos}
       //     </Link>
       //   </LineTooltip>
+    },
+    {
+      dataField: "icn3d_view",
+      text: "View Data",
+      sort: false,
+      headerStyle: (colum, colIndex) => {
+        return {
+          backgroundColor: "#4B85B6",
+          color: "white",
+        };
+      },
+      formatter: (value, row) =>
+        row.icn3d_view ? 
+        (<LineTooltip text="View iCn3D page">
+            <a href={row.icn3d_view.url} target="_blank" rel="noopener noreferrer">
+              {row.icn3d_view.label}
+            </a>
+          </LineTooltip>
+        ) : (
+          ""
+        ),
     },
     {
       dataField: "mining_tool_list",
@@ -1447,7 +1553,6 @@ function formatNamesDataBasedOnType(data, type) {
     {
       dataField: "start_pos",
       text: proteinStrings.startpos.name,
-
       sort: true,
       headerStyle: (colum, colIndex) => {
         return {
@@ -1492,6 +1597,36 @@ function formatNamesDataBasedOnType(data, type) {
         <>
           {row.sequence_org} → {row.sequence_mut}
         </>
+      ),
+    },
+    {
+      dataField: "glycoeffect",
+      text: "Glycoeffect",
+      style: { whiteSpace: "nowrap" },
+      headerStyle: (column, colIndex) => {
+        return {
+          backgroundColor: "#4B85B6",
+          color: "white",
+          width: "25%",
+        };
+      },
+      formatter: (value, row) => (
+        <div>
+          {value && value.map((gleff, index) => (
+            <div key={index} className="pt-1">
+              <Badge pill text="undefined" bg="undefined"
+                style={{
+                    backgroundColor: `${glycoEffect[gleff].color}`,
+                    color: "white",
+                    fontSize: "inherit",
+                    fontWeight: "400"
+                }}
+              >
+                {glycoEffect[gleff].text}
+              </Badge>
+            </div>
+          ))}
+        </div>
       ),
     },
     {
@@ -1547,13 +1682,6 @@ function formatNamesDataBasedOnType(data, type) {
       dataField: "start_pos",
       text: proteinStrings.startpos.name,
       sort: true,
-      defaultSortField: "start_pos",
-      sortFunc: (a, b, order, start_pos) => {
-        if (order === "asc") {
-          return b - a;
-        }
-        return a - b; // desc
-      },
       formatter: (value, row) => (
         <>{row.start_pos === row.end_pos ? <LineTooltip text="View siteview details">
           <Link to={`${routeConstants.siteview}${id}/${row.start_pos}`}>
@@ -1928,6 +2056,132 @@ function formatNamesDataBasedOnType(data, type) {
       formatter: (value, row) => <CollapsibleText text={row.comment} lines={2} />,
     },
   ];
+
+  const metalBindingColumns = [
+    {
+      dataField: "evidence",
+      text: proteinStrings.evidence.name,
+      headerStyle: (colum, colIndex) => {
+        return {
+          // width: "15%",
+        };
+      },
+      formatter: (cell, row) => {
+        return <EvidenceList evidences={groupEvidences(cell)} />;
+      },
+    },
+    {
+      dataField: "sites",
+      text: proteinStrings.residues.name,
+      sort: true,
+      formatter: (value, row) =>
+      value ?  (row.sites.map((obj, index, arr) =>
+        <span>
+            {obj.amino_acid}
+            {obj.position}{index === arr.length -1 ? "" : "; "}
+        </span>))
+        : (
+        "Not Reported"
+      )    
+    },
+    {
+      dataField: "ligand",
+      text: proteinStrings.ligand.name,
+      sort: true,
+      formatter: (value, row) => {
+        let met = value.split('(')[0];
+        let openPar = value.indexOf('(');
+        let closePar = value.indexOf(')');
+        let supScrp = "";
+        if (openPar !== -1 && closePar !== -1) {
+          supScrp = value.substring(openPar + 1, closePar);
+        }
+        return <span>{met}<sup>{supScrp}</sup>[<a href={"https://www.ebi.ac.uk/chebi/" + row.chebi_lig_id} target="_blank" rel="noopener noreferrer">{row.chebi_lig_id}</a>]</span>;
+      }
+    },
+    {
+      dataField: "uniprotkb_ligand_comment",
+      text: proteinStrings.notes.name,
+      sort: true,
+      headerStyle: (colum, colIndex) => {
+        return {
+          width: "20%",
+        };
+      },
+      formatter: (value, row) => <CollapsibleText text={row.uniprotkb_ligand_comment} lines={2} />,
+    },
+  ];
+
+  const domainColumns = [
+    {
+      dataField: "evidence",
+      text: proteinStrings.evidence.name,
+      headerStyle: (colum, colIndex) => {
+        return {
+          // width: "15%",
+        };
+      },
+      formatter: (cell, row) => {
+        return <EvidenceList evidences={groupEvidences(cell)} />;
+      },
+    },
+    {
+      dataField: "ann_type",
+      text: proteinStrings.type.name,
+      sort: true,
+      formatter: (value, row) => (value ? <>{domainAnnType[row.ann_type.toLowerCase()] ? domainAnnType[row.ann_type.toLowerCase()] : row.ann_type}</> : "No data available"),
+    },
+    {
+      dataField: "start_aa",
+      text: proteinStrings.residue.name,
+      sort: true,
+      formatter: (value, row) =>
+        value ? (
+          <span>
+            {row.start_aa}
+            {row.start_pos}
+            {" to "}
+            {row.end_aa}
+            {row.end_pos}
+          </span>
+        ) : (
+          ""
+        )
+    },
+    {
+      dataField: "uniprotkb_annotation",
+      text: proteinStrings.annotation_comment.name,
+      sort: true,
+      headerStyle: (colum, colIndex) => {
+        return {
+          width: "20%",
+        };
+      },
+      formatter: (value, row) => <CollapsibleText text={row.uniprotkb_annotation} lines={2} />,
+    },
+    {
+      dataField: "glycosite_overlap",
+      text: proteinStrings.overlapping_glycosites.name,
+      sort: true,
+      headerStyle: (colum, colIndex) => {
+        return {
+          width: "20%",
+        };
+      },
+       formatter: (value, row) =>
+        value ?  (row.glycosite_overlap.map((obj, index, arr) => <>
+          <LineTooltip text="View siteview details">
+            <Link to={`${routeConstants.siteview}${id}/${obj.position}`}>
+              {obj.amino_acid}
+              {obj.position}
+            </Link>
+          </LineTooltip>{index === arr.length -1 ? "" : "; "}</>))
+         : (
+          ""
+        )
+    },
+  ];
+
   const glycationColumns = [
     {
       dataField: "evidence",
@@ -2116,6 +2370,8 @@ function formatNamesDataBasedOnType(data, type) {
       viewer: true,
       names_synonyms: true,
       phosphorylation: true,
+      metal_binding: true,
+      domain: true,
       glycation: true,
       function: true,
       glycanLigands: true,
@@ -2642,7 +2898,7 @@ function formatNamesDataBasedOnType(data, type) {
                           )}
                         </>
                       )}
-                      <div>
+                      <div style={{ marginBottom: "5px" }}>
                         {organismEvidence &&
                           // For every organism object
                           Object.keys(organismEvidence).map((orgEvi) => (
@@ -2673,6 +2929,36 @@ function formatNamesDataBasedOnType(data, type) {
 													<p className="no-data-msg">{dataStatus}</p>
 												)} */}
                       </div>
+
+                      {lectin_list && lectin_list.length && (
+                        <div>
+                          <span>
+                              <strong>{"Lectin Class"}:&nbsp;</strong>
+                          </span>
+                          <span className="ps-0">
+                            {lectin_list.map((lectin, ind) => (
+                              <>
+                                <span
+                                  key={lectin.lectin_class}
+                                >
+                                  <span>
+                                    {lectin.lectin_class}
+                                  </span>
+                                  <span>
+                                    <EvidenceList
+                                      inline={true} key={"evidence" + ind}
+                                      evidences={groupEvidences(
+                                        lectin.evidence ? lectin.evidence : []
+                                      )}
+                                    />
+                                  </span>
+                                </span>
+                                <div style={{ marginBottom: "5px" }}/>
+                              </>
+                            ))}{" "}
+                          </span>
+                        </div>
+                      )}
                     </Card.Body>
                   </Accordion.Collapse>
                 </Card>
@@ -2754,6 +3040,10 @@ function formatNamesDataBasedOnType(data, type) {
                             </div>
                             <div className="text-muted">
                               <strong><sup>2</sup></strong><span> Displayed using <a href={"https://molstar.org/viewer-docs/"} target="_blank" rel="noopener noreferrer">Mol*</a></span>
+                            </div>
+                            <div className="text-muted">
+                              <strong><sup>3</sup></strong><span> View {structure} in <a href={structureType === "experimental" ? `https://www.ncbi.nlm.nih.gov/Structure/icn3d/?mmdbid=${structure}&bu=1` : 
+                              `https://www.ncbi.nlm.nih.gov/Structure/icn3d/?afmem=off&afid=${typeof id === 'string' ? id.replace(/-.*$/, '') : ''}`} target="_blank" rel="noopener noreferrer">iCn3D</a></span>
                             </div>
                           </div>)
                           : (
@@ -3452,6 +3742,205 @@ function formatNamesDataBasedOnType(data, type) {
                   </Accordion.Collapse>
                 </Card>
               </Accordion>
+               {/* Metal Binding */}
+              <Accordion
+                id="Metal-Binding"
+                defaultActiveKey="0"
+                className="panel-width"
+                style={{ padding: "20px 0" }}
+              >
+                <Card>
+                  <Card.Header style={{paddingTop:"12px", paddingBottom:"12px"}} className="panelHeadBgr">
+                    <span className="gg-green d-inline">
+                      <HelpTooltip
+                        title={DetailTooltips.protein.metal_binding.title}
+                        text={DetailTooltips.protein.metal_binding.text}
+                        urlText={DetailTooltips.protein.metal_binding.urlText}
+                        url={DetailTooltips.protein.metal_binding.url}
+                        helpIcon="gg-helpicon-detail"
+                      />
+                    </span>
+                    <h4 className="gg-green d-inline">
+                      {stringConstants.sidebar.metal_binding.displayname}
+                    </h4>
+                    <div className="float-end">
+                      <span>
+                        <Link to={`${routeConstants.protVista}${id}`}>
+                          <Button
+                            type="button"
+                            style={{ marginLeft: "5px" }}
+                            className="gg-btn-blue"
+                          >
+                            <FaSearchPlus /> ProtVista
+                          </Button>
+                        </Link>
+                      </span>
+
+                      <span className="gg-download-btn-width text-end">
+                        <DownloadButton
+                          types={[
+                            {
+                              display: "Metal Binding (*.csv)",
+                              type: "metal_binding_csv",
+                              format: "csv",
+                              data: "protein_section",
+                              section: "binding_sites",
+                            }
+                          ]}
+                          dataId={id}
+                          itemType="protein_section"
+                          showBlueBackground={true}
+                          enable={binding_sites && binding_sites.length > 0}
+                        />
+                      </span>
+
+                      <CardToggle cardid="metal-binding" toggle={collapsed.metal_binding} eventKey="0" toggleCollapse={toggleCollapse}/>
+                    </div>
+                  </Card.Header>
+                  <Accordion.Collapse eventKey="0">
+                    <Card.Body>
+                      {binding_sites && binding_sites.length !== 0 && (
+                        <ClientServerPaginatedTableFullScreen
+                          data={metalBinding}
+                          columns={metalBindingColumns}
+                          onClickTarget={"#metal_binding"}
+                          defaultSortField={"start_pos"}
+                          defaultSortOrder="asc"
+                          viewPort={true}
+                          title="Metal Binding"
+                          download={
+                            {
+                                types:[
+                                  {
+                                    display: "Metal Binding (*.csv)",
+                                    type: "metal_binding_csv",
+                                    format: "csv",
+                                    data: "protein_section",
+                                    section: "binding_sites",
+                                  }
+                                ],
+                                dataId:id,
+                                itemType:"protein_section"
+                            }
+                          }
+                        />
+                      )}
+                      {!binding_sites && <p>{dataStatus}</p>}
+                    </Card.Body>
+                  </Accordion.Collapse>
+                </Card>
+              </Accordion>
+               {/* Domain */}
+              <Accordion
+                id="Domain"
+                defaultActiveKey="0"
+                className="panel-width"
+                style={{ padding: "20px 0" }}
+              >
+                <Card>
+                  <Card.Header style={{paddingTop:"12px", paddingBottom:"12px"}} className="panelHeadBgr">
+                    <span className="gg-green d-inline">
+                      <HelpTooltip
+                        title={DetailTooltips.protein.domain.title}
+                        text={DetailTooltips.protein.domain.text}
+                        urlText={DetailTooltips.protein.domain.urlText}
+                        url={DetailTooltips.protein.domain.url}
+                        helpIcon="gg-helpicon-detail"
+                      />
+                    </span>
+                    <h4 className="gg-green d-inline">
+                      {stringConstants.sidebar.domain.displayname}
+                    </h4>
+                    <div className="float-end">
+                      <LineTooltip text={DetailTooltips.protein.glycolens.text}>                      
+                        <span className="text-end gg-download-btn-width pb-3">
+                          <FormControlLabel
+                            control={
+                              <Switch
+                                checked={glycoLens}
+                                onChange={() => {
+                                  try {
+                                    setGlycoLens(!glycoLens);
+                                  } catch(error) {
+                                  }
+                                }}
+                                name="checkedB"
+                                color="primary"
+                              />
+                            }
+                            label="GlycoLens"
+                            classes={{
+                              root:"gg-txt-blue"
+                            }}
+                          />
+                        </span>
+                      </LineTooltip>
+                      <span>
+                        <Link to={`${routeConstants.protVista}${id}`}>
+                          <Button
+                            type="button"
+                            style={{ marginLeft: "5px" }}
+                            className="gg-btn-blue"
+                          >
+                            <FaSearchPlus /> ProtVista
+                          </Button>
+                        </Link>
+                      </span>
+
+                      <span className="gg-download-btn-width text-end">
+                        <DownloadButton
+                          types={[
+                            {
+                              display: "Domain (*.csv)",
+                              type: "domain_csv",
+                              format: "csv",
+                              data: "protein_section",
+                              section: "domain_list",
+                            }
+                          ]}
+                          dataId={id}
+                          itemType="protein_section"
+                          showBlueBackground={true}
+                          enable={domain_list && domain_list.length > 0}
+                        />
+                      </span>
+
+                      <CardToggle cardid="domain" toggle={collapsed.domain} eventKey="0" toggleCollapse={toggleCollapse}/>
+                    </div>
+                  </Card.Header>
+                  <Accordion.Collapse eventKey="0">
+                    <Card.Body>
+                      {domain_list && domain_list.length !== 0 && (
+                        <ClientServerPaginatedTableFullScreen
+                          data={domain_list.filter(obj => glycoLens ? obj.glycosite_overlap && obj.glycosite_overlap.length > 0 : true)}
+                          columns={domainColumns}
+                          onClickTarget={"#domain"}
+                          defaultSortField={"start_pos"}
+                          defaultSortOrder="asc"
+                          viewPort={true}
+                          title="Domain"
+                          download={
+                            {
+                                types:[
+                                  {
+                                    display: "Domain (*.csv)",
+                                    type: "domain_csv",
+                                    format: "csv",
+                                    data: "protein_section",
+                                    section: "domain_list",
+                                  }
+                                ],
+                                dataId:id,
+                                itemType:"protein_section"
+                            }
+                          }
+                        />
+                      )}
+                      {!domain_list && <p>{dataStatus}</p>}
+                    </Card.Body>
+                  </Accordion.Collapse>
+                </Card>
+              </Accordion>
               {/*  Sequence */}
               <Accordion
                 id="Sequence"
@@ -3509,6 +3998,10 @@ function formatNamesDataBasedOnType(data, type) {
                                     n_glycosylation: sequenceFeatures.n_linked_sites,
                                     o_glycosylation: sequenceFeatures.o_linked_sites,
                                     snv: sequenceFeatures.snv_sites,
+                                    n_glyco_sequon_gain: sequenceFeatures.sites_with_n_glyco_sequon_gain,
+                                    n_glyco_sequon_loss: sequenceFeatures.sites_with_n_glyco_sequon_loss,
+                                    o_glyco_site_loss: sequenceFeatures.sites_with_o_glyco_site_loss,
+                                    snv_non_glyco: sequenceFeatures.sites_snv_non_glyco,
                                     // site_annotation: sequenceFeatures.sequon_annotation_sites,
                                     phosphorylation: sequenceFeatures.phosphorylation_sites,
                                     glycation: sequenceFeatures.glycation_sites,
@@ -3538,6 +4031,10 @@ function formatNamesDataBasedOnType(data, type) {
                                   n_glycosylation: sequenceFeatures.n_linked_sites,
                                   o_glycosylation: sequenceFeatures.o_linked_sites,
                                   snv: sequenceFeatures.snv_sites,
+                                  n_glyco_sequon_gain: sequenceFeatures.sites_with_n_glyco_sequon_gain,
+                                  n_glyco_sequon_loss: sequenceFeatures.sites_with_n_glyco_sequon_loss,
+                                  o_glyco_site_loss: sequenceFeatures.sites_with_o_glyco_site_loss,
+                                  snv_non_glyco: sequenceFeatures.sites_snv_non_glyco,
                                   // site_annotation: sequenceFeatures.sequon_annotation_sites,
                                   phosphorylation: sequenceFeatures.phosphorylation_sites,
                                   glycation: sequenceFeatures.glycation_sites,
@@ -3552,6 +4049,7 @@ function formatNamesDataBasedOnType(data, type) {
                               sequenceTemplateText={sequenceTemplateText}
                               setSequenceTemplateText={setSequenceTemplateText}
                               consensusMenu={consensusMenu}
+                              multiSequence={false}
                             />
                           )}
                         </Grid>
@@ -3655,6 +4153,7 @@ function formatNamesDataBasedOnType(data, type) {
                                   table_id={"snv_disease"}
                                   record_id={id}
                                   serverPagination={true}
+                                  showFilters={true}
                                   totalDataSize={mutataionWithdiseaseTotal}
                                   setAlertDialogInput={setAlertDialogInput}
                                   setCardLoading={setCardLoadingSnv}
@@ -3703,6 +4202,7 @@ function formatNamesDataBasedOnType(data, type) {
                                   table_id={"snv_non_disease"}
                                   record_id={id}
                                   serverPagination={true}
+                                  showFilters={true}
                                   totalDataSize={mutataionWithoutdiseaseTotal}
                                   setAlertDialogInput={setAlertDialogInput}
                                   setCardLoading={setCardLoadingSnv}
@@ -3802,8 +4302,6 @@ function formatNamesDataBasedOnType(data, type) {
                           columns={mutagenesisColumns}
                           idField={"index"}
                           onClickTarget={"#mutagenesis"}
-                          defaultSortField={"start_pos"}
-                          defaultSortOrder="asc"
                           viewPort={true}
                           title="Mutagenesis"
                           download={

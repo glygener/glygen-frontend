@@ -37,10 +37,20 @@
 .nav-track > .container {
   padding-left: 0px !important;
   padding-right: 0px !important;
+  max-width: none !important;
 }
 .nav-track-manager > .container {
   padding-left: 0px !important;
   padding-right: 0px !important;
+}
+
+nightingale-navigation {
+    .handle {
+        fill: var(--gg-blue);
+        stroke: black;
+        stroke-width: 0.5px;
+        height: 33px;
+    }
 }
 
 .hidden {
@@ -116,7 +126,20 @@
   padding-top: 10px;
   cursor: pointer;
 }
-
+/* rectangle */
+.super10 {
+  /* color: #fff; */
+  font-size: 20px;
+  padding-top: 10px;
+  cursor: pointer;
+}
+/* hexagon */
+.super11 {
+  color: #3c8d42;
+  font-size: 20px;
+  padding-top: 10px;
+  cursor: pointer;
+}
 #glycotrack,
 #glycotrack1 {
   height: 60px;
@@ -134,6 +157,7 @@
 .nav-links {
   /* padding-top: 50px; */
   margin-left: 15px !important;
+  cursor: pointer;
 }
 .indentsubnav {
   padding-bottom: -10px;

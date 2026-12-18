@@ -38,6 +38,8 @@ const BiomarkerList = props => {
   const [pagination, setPagination] = useState([]);
   const [selectedColumns, setSelectedColumns] = useState(BIOMARKER_COLUMNS);
   const [page, setPage] = useState(1);
+  const [sortField, setSortField] = useState("hit_score");
+  const [sortOrder, setSortOrder] = useState("desc");
   const [appliedFilters, setAppliedFilters] = useState([]);
   const [availableFilters, setAvailableFilters] = useState([]);
   const [sizePerPage, setSizePerPage] = useState(20);
@@ -47,6 +49,8 @@ const BiomarkerList = props => {
     (state, newState) => ({ ...state, ...newState }),
     { show: false, id: "" }
   );
+  const [filterReset, setFilterReset] = useState(0);
+  
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -60,8 +64,8 @@ const BiomarkerList = props => {
       id,
       (page - 1) * sizePerPage + 1,
       sizePerPage,
-      "hit_score",
-      "desc",
+      sortField,
+      sortOrder,
       appliedFilters
     )
       .then(({ data }) => {
@@ -100,6 +104,8 @@ const BiomarkerList = props => {
       return;
     }
     setPage(page);
+    setSortField(sortField);
+    setSortOrder(sortOrder);
     setSizePerPage(sizePerPage);
     setPageLoading(true);
     getBiomarkerList(
@@ -191,7 +197,9 @@ const BiomarkerList = props => {
                   type="button"
                   className="gg-btn-blue reset-filter-btn"
                   onClick={() => {
-                    window.location.reload();
+                    if (appliedFilters.length > 0) {
+                      setFilterReset(appliedFilters.length);
+                    }
                   }}
                 >
                   Reset Filters
@@ -201,13 +209,17 @@ const BiomarkerList = props => {
                 availableOptions={availableFilters}
                 selectedOptions={appliedFilters}
                 onFilterChange={handleFilterChange}
+                filterReset={filterReset}
+                setFilterReset={setFilterReset}
               />
               <div className="reset-filter-btn-container ">
                 <Button
                   type="button"
                   className="gg-btn-blue reset-filter-btn"
                   onClick={() => {
-                    window.location.reload();
+                    if (appliedFilters.length > 0) {
+                      setFilterReset(appliedFilters.length);
+                    }
                   }}
                 >
                   Reset Filters

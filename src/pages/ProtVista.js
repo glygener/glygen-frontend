@@ -21,6 +21,7 @@ import DialogAlert from "../components/alert/DialogAlert";
 import { axiosError } from "../data/axiosError";
 import { useNavigate } from "react-router-dom";
 import { Grid } from "@mui/material";
+import proteinDetailData from "../data/json/proteinDetailData.json";
 
 if (!customElements.get('nightingale-manager')) {
   window.customElements.define("nightingale-manager", NightingaleManager);
@@ -38,6 +39,8 @@ if (!customElements.get('protvista-tooltip')) {
   window.customElements.define("protvista-tooltip", ProtvistaTooltip);
 }
 
+const domainAnnType = proteinDetailData.domain_ann_type;
+
 const ProtVista = () => {
   let { id, Protvistadisplay } = useParams();
   const navigate = useNavigate();
@@ -51,6 +54,7 @@ const ProtVista = () => {
 
 
   const [expanded, setExpanded] = useState(false);
+  const [expandedMetal, setExpandedMetal] = useState(false);
   const [highlighted, setHighlighted] = useState(null);
 
   const nGlycanWithImage = useRef(null);
@@ -58,6 +62,11 @@ const ProtVista = () => {
   const oGlycanWithImage = useRef(null);
   const oGlycanWithoutImage = useRef(null);
   const nSequon = useRef(null);
+  const metalArrRefs = useRef([]); 
+
+  const metalData = useRef(null);
+  const [metalTypes, setMetalTypes] = useState([{ion: "", charge: ""}])
+  const domainData = useRef(null);
   const phosphorylationData = useRef(null);
   const glycationData = useRef(null);
   const mutationsData = useRef(null);
@@ -74,6 +83,28 @@ const ProtVista = () => {
     }
   );
 
+/**
+ * Utility function to map string value to hex color code.
+ * @param {string} str - input string.
+ **/
+const stringToHexColor = (str) => {
+  let hash = 0;
+  
+  // Generate a hash code from the string
+  for (let i = 0; i < str.length; i++) {
+    hash = str.charCodeAt(i) + ((hash << 5) - hash);
+  }
+  
+  // Convert the hash into a 6-digit hex code
+  let color = '#';
+  for (let i = 0; i < 3; i++) {
+    // Extract 8 bits at a time and format as a 2-digit hex
+    const value = (hash >> (i * 8)) & 0xFF;
+    color += value.toString(16).padStart(2, '0');
+  }
+  
+  return color;
+};
  
 
 useEffect(() => {
@@ -149,6 +180,50 @@ useEffect(() => {
         shape: "bridge",
       },
     ];
+
+    let metalTypesTemp = [];
+    if (data.binding_sites) {
+      metalTypesTemp = data.binding_sites.map(site => {
+        let met = site.ligand.split('(')[0];
+        const openPar = site.ligand.indexOf('(');
+        const closePar = site.ligand.indexOf(')');
+        let supScrp = "";
+        if (openPar !== -1 && closePar !== -1) {
+          supScrp = site.ligand.substring(openPar + 1, closePar);
+        }
+
+        let type = site.ligand ? { ion: met, charge: supScrp } : {ion: "", charge: ""};
+        return type;
+      })
+    }
+    let uniMetTypes = [...new Map(metalTypesTemp.map(type => [type.ion, type])).values()];
+    setMetalTypes(uniMetTypes);
+
+    var metTemp = 
+    {
+      type: "Binding-sites",
+      residues: [],
+      color: "red",
+      shape: "hexagon",
+    };
+
+    var metals = []
+    var metalMap = new Map();
+    if (uniMetTypes.length > 0) {
+      uniMetTypes.forEach((type, index) => {
+        let temp = JSON.parse(JSON.stringify(metTemp));
+        temp.type = type.ion;
+        metals.push(temp);
+        metalMap.set(type.ion, index);
+      })
+    }
+
+    var domainP = {
+      type: "domainP",
+      residues: [],
+      color: "#3c8d42",
+      shape: "rectangle",
+    };
     var phosphorylationP = {
       type: "PhosphorylationP",
       residues: [],
@@ -173,6 +248,39 @@ useEffect(() => {
       color: "purple",
       shape: "bridge",
     };
+
+    if (data.binding_sites) {
+      for (let bsites of data.binding_sites) {
+        if (bsites.start_pos === undefined) continue;
+        let met = bsites.ligand.split('(')[0];
+
+        const openPar = bsites.ligand.indexOf('(');
+        const closePar = bsites.ligand.indexOf(')');
+        let supScrp = "";
+        if (openPar !== -1 && closePar !== -1) {
+          supScrp = bsites.ligand.substring(openPar + 1, closePar);
+        }
+
+        if (metalMap.has(met)) {
+            metals[Number(metalMap.get(met))].residues.push({
+              start: bsites.start_pos,
+              end: bsites.end_pos,
+              color:  stringToHexColor(bsites.ligand_label + bsites.ligand),
+              shape: metals[0].shape,
+              accession: data.uniprot.uniprot_canonical_ac,
+              type: bsites.start_aa,
+              click: "block",
+              title: bsites.start_aa + "-" + bsites.start_pos,
+              tooltipContent:
+                "<div className=marker>Ligand: " +
+                met + "<sup>" + supScrp + "</sup>" +
+                "</div>" + 
+                (bsites.uniprotkb_ligand_comment ? "<div className=marker>Comment: " + bsites.uniprotkb_ligand_comment + "</div>": "") +
+                "",
+            });
+        } 
+      }
+    }
 
     if (data.glycosylation) {
       for (let glyco of data.glycosylation) {
@@ -317,6 +425,27 @@ useEffect(() => {
       }
     }
 
+    if (data.domain_list) {
+      for (let domain of data.domain_list) {
+        domainP.residues.push({
+          start: domain.start_pos,
+          end: domain.end_pos,
+          color: domainP.color,
+          shape: domainP.shape,
+          accession: data.uniprot.uniprot_canonical_ac,
+          type: domain.residue,
+          click: "block",
+          title: domain.start_aa + "-" + domain.start_pos + " to " + domain.end_aa + "-" + domain.end_pos,
+          tooltipContent:
+            "<div className=marker>" + (domain.ann_type ? "Type: " : "") +
+            (domainAnnType[domain.ann_type.toLowerCase()] ? domainAnnType[domain.ann_type.toLowerCase()] : domain.ann_type) +
+            "</div>" +
+            (domain.uniprotkb_annotation ? "<div className=marker>Name: " + domain.uniprotkb_annotation + "</div>": "") +
+            "",
+        });
+      }
+    }
+
     if (data.phosphorylation) {
       for (let phosphorylation of data.phosphorylation) {
         phosphorylationP.residues.push({
@@ -406,6 +535,7 @@ useEffect(() => {
           shape: glycos[4].shape,
           accession: data.uniprot.uniprot_canonical_ac,
           type: "N-Glycan-Sequon",
+          click: "block",
           title: site_annotation.start_pos + "-" + site_annotation.end_pos,
           tooltipContent:
             "<span className=marker>" +
@@ -461,6 +591,57 @@ useEffect(() => {
             ? "<div className=marker>Click marker to show " +
               (v["count"] - 1) +
               " more at this site.</div>"
+            : "";
+        return v;
+      })
+    );
+
+     // TO CHECK MULTILE GLYCOSYLATION AT SAME POINT
+    let metalsCombined = [];
+    for (let i in metals) {
+      var combinedMetalsResiduesMap = {};
+      for (let v of metals[i].residues) {
+        if (!combinedMetalsResiduesMap[v.start + ":" + v.end]) {
+          v["count"] = 1;
+          combinedMetalsResiduesMap[v.start + ":" + v.end] = v;
+        } else {
+          combinedMetalsResiduesMap[v.start + ":" + v.end].count += 1;
+        }
+      }
+      metalsCombined.push(
+        Object.values(combinedMetalsResiduesMap).map(function (v) {
+          v["tooltipContent"] +=
+            v["count"] > 1
+              ? ""
+              // "<div className=marker>Click marker to show " +
+              //   (v["count"] - 1) +
+              //   " more at this site.</div>"
+              : "";
+          return v;
+        })
+      );
+    }
+
+
+     // TO CHECK MULTILE DOMAIN AT SAME POINT
+    let domainCombined = [];
+    var combinedDomainoResiduesMap = {};
+    for (let v of domainP.residues) {
+      if (!combinedDomainoResiduesMap[v.start + ":" + v.end]) {
+        v["count"] = 1;
+        combinedDomainoResiduesMap[v.start + ":" + v.end] = v;
+      } else {
+      combinedDomainoResiduesMap[v.start + ":" + v.end].count += 1;
+      }
+    }
+    domainCombined.push(
+      Object.values(combinedDomainoResiduesMap).map(function (v) {
+        v["tooltipContent"] +=
+          v["count"] > 1
+            ? ""
+            // "<div className=marker>Click marker to show " +
+            //   (v["count"] - 1) +
+            //   " more at this site.</div>"
             : "";
         return v;
       })
@@ -542,6 +723,8 @@ useEffect(() => {
       oGlycanWithoutImage: glycosCombined[3],
       nSequon: glycosCombined[4],
       phosphorylationData: phosphoCombined[0],
+      metalCombData: metalsCombined,
+      domainData: domainCombined[0],
       glycationData: glycatCombined[0],
       mutationsData: mutationsCombined[0],
       mutagenesisData: mutagenesisCombined[0],
@@ -552,6 +735,64 @@ useEffect(() => {
     let currentTooltip;
     ref.current &&
       ref.current.addEventListener("change", (event) => {
+        const { eventType, feature, coords } = event.detail;
+        if (eventType === "click") {
+          if (event.detail.feature.click !== "block") {
+            if (currentTooltip) {
+              document.body.removeChild(currentTooltip);
+              currentTooltip = null; 
+            }
+            const route = routeConstants.siteview + id + "/" + event.detail.feature.start;
+            navigate(route);
+          } else {
+            return;
+          } 
+        } 
+        if (eventType === "mouseover") {
+          if (currentTooltip) {
+            document.body.removeChild(currentTooltip);
+            currentTooltip = null;
+          } 
+          currentTooltip = document.createElement("protvista-tooltip");
+          // set attributes
+          currentTooltip.title = feature.title;
+          currentTooltip.visible = true;
+          const [x, y] = coords;
+          currentTooltip.x = x;
+          currentTooltip.y = y;
+          currentTooltip.innerHTML = feature.tooltipContent;
+          // add the component to the document
+          document.body.appendChild(currentTooltip);
+          const closeButton = document.createElement("button");
+          closeButton.innerHTML = "X";
+          closeButton.className = "tooltip-close";
+
+          const onCloseButton = () => {
+            // remove the click listener
+            closeButton.removeEventListener("click", onCloseButton);
+
+            //cleanup tooltip
+            if (currentTooltip) {
+              document.body.removeChild(currentTooltip);
+              currentTooltip = null;
+            }
+          };
+
+          closeButton.addEventListener("click", onCloseButton);
+          currentTooltip.appendChild(closeButton);
+        } else if (eventType === "mouseout") {
+          if (currentTooltip) {
+            document.body.removeChild(currentTooltip);
+            currentTooltip = null;
+          }
+        }
+      });
+  };
+
+    const addTooltipToArrayReference = (ref) => {
+    let currentTooltip;
+    ref &&
+      ref.addEventListener("change", (event) => {
         const { eventType, feature, coords } = event.detail;
         if (eventType === "click") {
           if (event.detail.feature.click !== "block") {
@@ -638,6 +879,35 @@ useEffect(() => {
       ];
     }
 
+    let mData = [] 
+    formattedData.metalCombData.map((data) => {
+      mData.push(...data)
+    })
+
+    if (metalData && metalData.current) {
+      metalData.current.data = [
+        ...mData
+      ];
+    }
+
+    for (let i = 0; i < metalTypes.length > 0; i++) {
+      if (metalArrRefs.current[i]) {
+        metalArrRefs.current[i].data = formattedData.metalCombData[i];
+        setTracksShown({
+          [metalTypes[i].ion + "Data"]: formattedData.metalCombData[i].length > 0,
+        });
+        addTooltipToArrayReference(metalArrRefs.current[i]);
+      }
+    }
+
+    if (domainData.current) {
+      domainData.current.data = formattedData.domainData;
+
+      setTracksShown({
+        domainData: formattedData.domainData.length > 0,
+      });
+    }
+
     if (phosphorylationData.current) {
       phosphorylationData.current.data = formattedData.phosphorylationData;
 
@@ -673,6 +943,8 @@ useEffect(() => {
     addTooltipToReference(oGlycanWithImage);
     addTooltipToReference(oGlycanWithoutImage);
     addTooltipToReference(nSequon);
+    addTooltipToReference(metalData);
+    addTooltipToReference(domainData);
     addTooltipToReference(phosphorylationData);
     addTooltipToReference(glycationData);
     addTooltipToReference(mutationsData);
@@ -680,7 +952,7 @@ useEffect(() => {
     setPageLoading(false);
 
     // eslint-disable-next-line
-  }, [data]);
+  }, [data, expandedMetal]);
 
   return (
     <>
@@ -727,15 +999,16 @@ useEffect(() => {
             <ProtvistaSidebar
               tracksShown={tracksShown}
               expanded={expanded}
+              metalTypes={metalTypes}
+              expanded2={expandedMetal}
               handleExpand={() => setExpanded(!expanded)}
+              handleExpand2={() => setExpandedMetal(!expandedMetal)}
             />
           </Col>
-
           <Col xs={12} sm={12} xl={10} className="prot-body-content">
             {data && data.sequence && data.sequence.length && (
-              <div style={{height: expanded ? "740px" : "440px"}}>
+              <div style={{height: String(600 + (expanded ? 300 : 0) + (expandedMetal ? 80 + (metalTypes && metalTypes.length > 0) ? metalTypes.length * 60 : 0 : 0)) + "px"}}>
                 <nightingale-manager
-                  width={data.sequence.length}
                   class={`nav-track-manager`}
                   reflected-attributes="length display-start display-end highlight-start highlight-end variantfilters"
                   id="manager"
@@ -743,11 +1016,9 @@ useEffect(() => {
                   <nightingale-navigation
                     id="navigation"
                     class={`nav-track glycotrack`}
-                    length={data.sequence.length * 1.4}
+                    length={data.sequence.length}
                     display-start={1}
                     display-end={data.sequence.length}
-                    ruler-start={1}
-                    width={data.sequence.length}
                     height="60"
                   /> 
                   <nightingale-sequence
@@ -755,7 +1026,6 @@ useEffect(() => {
                     class="nav-track"
                     length={data.sequence.length}
                     sequence={data.sequence.sequence}
-                    width={data.sequence.length}
                     height="60"
                   /> 
                   {/* Blank Track */}
@@ -765,7 +1035,6 @@ useEffect(() => {
                     display-start={1}
                     display-end={data.sequence.length}
                     layout="non-overlapping"
-                    width={data.sequence.length}
                     height="80"
                   />
                   <nightingale-track
@@ -778,10 +1047,9 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={allTrack}
-                    width={data.sequence.length}
                     height={expanded ? "0": "80"}
                     id="id-nightingale-track"
-                  />
+                  />                  
                 <nightingale-overlay for="root"></nightingale-overlay> 
                   <nightingale-track 
                     id="ptrack1"
@@ -795,7 +1063,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={nGlycanWithImage}
-                    width={data.sequence.length}
                     height="60"
                   />
                   <nightingale-track
@@ -809,7 +1076,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={nGlycanWithoutImage}
-                    width={data.sequence.length}
                     height="60"
                   />
                   <nightingale-track
@@ -823,7 +1089,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={oGlycanWithImage}
-                    width={data.sequence.length}
                     height="60"
                   />
                   <nightingale-track
@@ -837,7 +1102,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={oGlycanWithoutImage}
-                    width={data.sequence.length}
                     height="60"
                   />
                   <nightingale-track
@@ -851,7 +1115,58 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={nSequon}
-                    width={data.sequence.length}
+                    height="60"
+                  />
+                  {/* Blank Track */}
+                  <nightingale-track
+                    class={`nav-track glycotrack emptytrack` + (expandedMetal ? "" : " hidden")}
+                    length={data.sequence.length}
+                    display-start={1}
+                    display-end={data.sequence.length}
+                    layout="non-overlapping"
+                    height="80"
+                  />
+                  <nightingale-track
+                    class={
+                      `nav-track nav-combinetrack hover-style glycotrack1` +
+                      (expandedMetal ? " hidden" : "") +
+                      (highlighted === "metal_binding" ? " highlight" : "")
+                    }
+                    length={data.sequence.length}
+                    display-start={1}
+                    display-end={data.sequence.length}
+                    layout="non-overlapping"
+                    ref={metalData}
+                    height={expandedMetal ? "0": "80"}
+                    id="id-nightingale-track"
+                  />
+
+                  {metalTypes && metalTypes.length > 0 && metalTypes.map ((type, index) => 
+                    <nightingale-track 
+                      id={"ptrack1" + "type"}
+                      class={
+                        `nav-track glycotrack ` +
+                        (expandedMetal ? "" : " hidden")
+                      }
+                      length={data.sequence.length}
+                      display-start={1}
+                      display-end={data.sequence.length}
+                      layout="non-overlapping"
+                      ref={(node) => {
+                        if (node) metalArrRefs.current[index] = node;
+                      }}
+                      height="60"
+                    />
+                  )}
+                  <nightingale-track
+                    class={
+                      `nav-track glycotrack` + (highlighted === "domain" ? " highlight" : "")
+                    }
+                    length={data.sequence.length}
+                    display-start={1}
+                    display-end={data.sequence.length}
+                    layout="non-overlapping"
+                    ref={domainData}
                     height="60"
                   />
                   <nightingale-track
@@ -863,7 +1178,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={phosphorylationData}
-                    width={data.sequence.length}
                     height="60"
                   />
                   <nightingale-track
@@ -873,7 +1187,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={glycationData}
-                    width={data.sequence.length}
                     height="60"
                   />
 
@@ -884,7 +1197,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={mutationsData}
-                    width={data.sequence.length}
                     height="60"
                   />
                   <nightingale-track
@@ -896,7 +1208,6 @@ useEffect(() => {
                     display-end={data.sequence.length}
                     layout="non-overlapping"
                     ref={mutagenesisData}
-                    width={data.sequence.length}
                     height="60"
                   />
                 </nightingale-manager>
@@ -988,6 +1299,32 @@ useEffect(() => {
                     &#9646;
                     <span className="superx">
                       <>N-Glycan-Sequon</>
+                    </span>
+                  </Col>
+                </Row>
+              </span>
+              <span
+                  className="super8 hover"
+                  onMouseEnter={() => setHighlighted("metal_binding")}
+              >
+                <Row>
+                  <Col sm={3} md={3}>
+                    &#x2B21;
+                    <span className="superx">
+                      <>Metal Binding (different colors)</>
+                    </span>
+                  </Col>
+                </Row>
+              </span>
+              <span
+                  className="super11 hover"
+                  onMouseEnter={() => setHighlighted("domain")}
+              >
+                <Row>
+                  <Col sm={3} md={3}>
+                    &#9646;
+                    <span className="superx">
+                      <>Domain</>
                     </span>
                   </Col>
                 </Row>

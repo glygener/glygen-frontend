@@ -236,6 +236,8 @@ const GlycanList = props => {
   const [availableFilters, setAvailableFilters] = useState([]);
   const [selectedColumns, setSelectedColumns] = useState(GLYCAN_COLUMNS);
   const [page, setPage] = useState(1);
+  const [sortField, setSortField] = useState("hit_score");
+  const [sortOrder, setSortOrder] = useState("desc");
   const [sizePerPage, setSizePerPage] = useState(20);
   const [totalSize, setTotalSize] = useState();
   const [pageLoading, setPageLoading] = useState(true);
@@ -253,6 +255,7 @@ const GlycanList = props => {
   const [searchQuery, setSearchQuery] = useState({});
   const [jobType, setJobType] = useState();
   const [queryType, setQueryType] = useState("");
+  const [filterReset, setFilterReset] = useState(0);
 
 
   function toggleDrawer(newOpen) {
@@ -389,7 +392,7 @@ const GlycanList = props => {
     logActivity("user", id);
     let cols = userSelectedColumns.map(col => col.id);
     getDisplayColumnList(userSelectedColumns, setSelectedColumns, columnSpecDispTypes);
-    getGlycanList(id, 1, sizePerPage, "hit_score", "desc", appliedFilters, cols)
+    getGlycanList(id, 1, sizePerPage, sortField, sortOrder, appliedFilters, cols)
       .then(({ data }) => {
         if (data.error_code) {
           let message = "list api call";
@@ -463,6 +466,8 @@ const GlycanList = props => {
     }
 
     setPage(page);
+    setSortField(sortField);
+    setSortOrder(sortOrder);
     setSizePerPage(sizePerPage);
     setPageLoading(true);
     let cols = userSelectedColumns.map(col => col.id);
@@ -581,7 +586,9 @@ const GlycanList = props => {
                   type="button"
                   className="gg-btn-blue reset-filter-btn"
                   onClick={() => {
-                    setAppliedFilters([]);
+                    if (appliedFilters.length > 0) {
+                      setFilterReset(appliedFilters.length);
+                    }
                   }}
                 >
                   Reset Filters
@@ -592,13 +599,17 @@ const GlycanList = props => {
                 availableOptions={availableFilters}
                 selectedOptions={appliedFilters}
                 onFilterChange={handleFilterChange}
+                filterReset={filterReset}
+                setFilterReset={setFilterReset}
               />
               <div className="reset-filter-btn-container ">
                 <Button
                   type="button"
                   className="gg-btn-blue reset-filter-btn"
                   onClick={() => {
-                    setAppliedFilters([]);
+                    if (appliedFilters.length > 0) {
+                      setFilterReset(appliedFilters.length);
+                    }
                   }}
                 >
                   Reset Filters

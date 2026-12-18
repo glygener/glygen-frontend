@@ -25,6 +25,8 @@ import { logActivity } from "../data/logging";
 import PageLoader from "../components/load/PageLoader";
 import DialogAlert from "../components/alert/DialogAlert";
 import { axiosError } from "../data/axiosError";
+import { NavLink } from "react-router-dom";
+import routeConstants from "../data/json/routeConstants";
 
 export function KnowledgeGraphGlycan() {
   let { id } = useParams();
@@ -557,6 +559,18 @@ export function KnowledgeGraphGlycan() {
         />
         <div className="gg-baseline list-page-container">
           <div className="sidebar-page-outreach p-4">
+            <div className="text-end p-3 pe-4">
+              <NavLink to={`${routeConstants.glycanDetail}${id}`}
+                style={id === "" ? { pointerEvents: 'none' } : {}}>
+                <Button
+                  type="button"
+                  className="gg-btn-blue"
+                  disabled={id === ""}
+                >
+                  Glycan Details
+                </Button>
+              </NavLink>
+            </div>
             <div
               style={{
                 border: "1px solid",
@@ -690,7 +704,7 @@ export function KnowledgeGraphGlycan() {
                   </div>
                 </Col>
                 <Col sm={2} md={2}>
-                  <div className="icons-content pt-1">
+                  <div className="icons-content">
                     <ol className="legendlists nowrap">
                       <span
                         className="glycan"
