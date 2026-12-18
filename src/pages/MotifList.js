@@ -21,6 +21,7 @@ import routeConstants from "../data/json/routeConstants";
 import { Col } from "react-bootstrap";
 import DirectSearch from "../components/search/DirectSearch.js";
 import { getSuperSearch } from '../data/supersearch';
+import { GLYCOMOTIF, PMID_MOTIF, GLYGEN_MOTIF_COLLECTION } from "../envVariables";
 
 const glycanStrings = stringConstants.glycan.common;
 const motifStrings = stringConstants.motif.common;
@@ -335,7 +336,6 @@ const MotifList = props => {
               on GlycoMotif.{" "}
             </div>
           </div>
-
           <div className="text-end">
             <DownloadButton
               types={[
