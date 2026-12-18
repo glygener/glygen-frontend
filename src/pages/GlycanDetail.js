@@ -1522,13 +1522,12 @@ const GlycanDetail = props => {
       dataField: "biomarker_url",
       text: biomarkerStrings.biomarker.name,
       defaultSortField: "name",
-      sort: true,
       headerStyle: (colum, colIndex) => {
         return { backgroundColor: "#4B85B6", color: "white" };
       },
       formatter: (value, row) => (
         <LineTooltip text="View details">
-          <Link to={row.biomarker_url}>{"View Biomarkers"}</Link>
+          <Link to={routeConstants.motifDetail + row.id + "#Biomarkers"}>{"View Biomarkers"}</Link>
         </LineTooltip>
       )
     }

@@ -272,7 +272,7 @@ const MotifDetail = (props) => {
             .getElementById(anchorElement.substr(1))
             .scrollIntoView({ behavior: "auto" });
         }
-      }, 1000);
+      }, 1500);
     });
     getMotifDetaildata.catch(({ response }) => {
       if (
