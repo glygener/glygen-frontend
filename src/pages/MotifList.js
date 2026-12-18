@@ -307,16 +307,33 @@ const MotifList = props => {
         />
         <section>
           <div className="content-box-md">
-            <Row>
-              <Grid item size= {{ xs: 12, sm: 12 }} className="text-center">
-                <div className="horizontal-heading">
-                  <h5>Look At</h5>
-                  <h2>
-                    List of <strong>Motifs</strong>
-                  </h2>
-                </div>
-              </Grid>
-            </Row>
+            <Grid item size= {{ xs: 12, sm: 12 }} className="text-center">
+              <div className="horizontal-heading">
+                <h5>Look At</h5>
+                <h2>
+                  List of <strong>Motifs</strong>
+                </h2>
+              </div>
+            </Grid>
+          </div>
+          <div className="pb-1 ps-3 pe-3">
+            The GlyGen glycan motif collection is actively maintained and curated through the{" "}
+            <a href={GLYCOMOTIF} target="_blank" rel="noopener">
+              GlycoMotif
+            </a>{" "}
+            project. Motifs are derived from the glycan determinant repertoire described by Cummings (2009), "The repertoire of glycan determinants in the human glycome"{" "}(
+            <a href={PMID_MOTIF} target="_blank" rel="noopener">
+              PMID: 19756298
+            </a>),{" "}
+            and have been expanded through incorporation of motif collections from additional community glycoinformatics resources and expert curation. Each motif is assigned a
+            stable identifier and mapped to corresponding glycan structures within GlyGen, enabling motif-based search, classification, and analysis.{" "}
+            <div>
+              See also{" "}
+              <a href={GLYGEN_MOTIF_COLLECTION} target="_blank" rel="noopener">
+                GlyGen motif collection
+              </a>{" "}
+              on GlycoMotif.{" "}
+            </div>
           </div>
 
           <div className="text-end">

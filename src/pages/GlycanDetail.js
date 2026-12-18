@@ -128,7 +128,7 @@ const CompositionDisplay = props => {
         <React.Fragment key={item.name}>
           {item.url ? (
             <>
-              <a href={item.url} target="_blank" rel="noopener noreferrer">
+              <a href={item.url} target="_blank" rel="noopener">
                 {item.name}
               </a>
               <sub>{item.count} </sub>
@@ -1019,7 +1019,7 @@ const GlycanDetail = props => {
       },
        formatter: (value, row) => (
         <>
-          {row.url ? <LinkMUI href={row.url} target="_blank" rel="noopener noreferrer">
+          {row.url ? <LinkMUI href={row.url} target="_blank" rel="noopener">
                 {value}
               </LinkMUI> : 
           <span>{value}</span>}
@@ -1066,7 +1066,7 @@ const GlycanDetail = props => {
             <a
               href={`https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${value}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
             >
             {value}
             </a>
@@ -1213,7 +1213,7 @@ const GlycanDetail = props => {
 
       formatter: (value, row) => (
         <LineTooltip text="View details on UniProt">
-          <a href={row.gene_link} target="_blank" rel="noopener noreferrer">
+          <a href={row.gene_link} target="_blank" rel="noopener">
             {value}
           </a>
         </LineTooltip>
@@ -1368,7 +1368,7 @@ const GlycanDetail = props => {
       formatter: (value, row) => (
         <>
           {row.cell_line && (<span className="nowrap">
-           {row.cell_line.name}{" "} ({row.cell_line.namespace}: <LineTooltip text="View cell / cell line expression details"><a href={row.cell_line.url} target="_blank" rel="noopener noreferrer">{row.cell_line.id}</a></LineTooltip>)
+           {row.cell_line.name}{" "} ({row.cell_line.namespace}: <LineTooltip text="View cell / cell line expression details"><a href={row.cell_line.url} target="_blank" rel="noopener">{row.cell_line.id}</a></LineTooltip>)
           </span>)}
         </>
       ),
@@ -1460,7 +1460,7 @@ const GlycanDetail = props => {
       formatter: (value, row) => (
         <>
           {row.tissue && (<span className="nowrap">
-            {row.tissue.name}{" "} ({row.tissue.namespace}: <LineTooltip text="View tissue / bodily fluid expression details"><a href={row.tissue.url} target="_blank" rel="noopener noreferrer">{row.tissue.id}</a></LineTooltip>)
+            {row.tissue.name}{" "} ({row.tissue.namespace}: <LineTooltip text="View tissue / bodily fluid expression details"><a href={row.tissue.url} target="_blank" rel="noopener">{row.tissue.id}</a></LineTooltip>)
           </span>)}
         </>
       ),
@@ -1515,6 +1515,20 @@ const GlycanDetail = props => {
       formatter: (value, row) => (
         <LineTooltip text="View details">
           <Link to={routeConstants.motifDetail + row.id}>{row.name}</Link>
+        </LineTooltip>
+      )
+    },
+    {
+      dataField: "biomarker_url",
+      text: biomarkerStrings.biomarker.name,
+      defaultSortField: "name",
+      sort: true,
+      headerStyle: (colum, colIndex) => {
+        return { backgroundColor: "#4B85B6", color: "white" };
+      },
+      formatter: (value, row) => (
+        <LineTooltip text="View details">
+          <Link to={row.biomarker_url}>{"View Biomarkers"}</Link>
         </LineTooltip>
       )
     }
@@ -1729,7 +1743,7 @@ const GlycanDetail = props => {
               {(nonExistent.reason.type === "discontinued_in_glygen") && (<AlertTitle> The GlyTouCan accession {id} is discontinued in GlyGen</AlertTitle>)}
               {(nonExistent.reason.type === "never_in_glygen_current_in_glytoucan") && (<AlertTitle> The GlyTouCan accession {id} does not exists in GlyGen</AlertTitle>)}
               {(nonExistent.reason.type === "never_in_glygen_current_in_glytoucan" || nonExistent.reason.type === "discontinued_in_glygen") && (<div>{"Valid ID in GlyTouCan: "} 
-                <a href={"https://glytoucan.org/Structures/Glycans/" + id} target="_blank" rel="noopener noreferrer">
+                <a href={"https://glytoucan.org/Structures/Glycans/" + id} target="_blank" rel="noopener">
                   {id}
                 </a>
               </div>)}
@@ -1971,13 +1985,13 @@ const GlycanDetail = props => {
                                   title="Related Glycans"
                                   id="gg-dropdown-navbar"
                                 >
-                                  {tool_support.gnome_glygen_nglycans === "yes" && glytoucan && <NavDropdown.Item href={"https://gnome.glyomics.org/restrictions/GlyGen_NGlycans.StructureBrowser.html?focus=" + glytoucan.glytoucan_ac} target="_blank" rel="noopener noreferrer">
+                                  {tool_support.gnome_glygen_nglycans === "yes" && glytoucan && <NavDropdown.Item href={"https://gnome.glyomics.org/restrictions/GlyGen_NGlycans.StructureBrowser.html?focus=" + glytoucan.glytoucan_ac} target="_blank" rel="noopener">
                                     GlyGen N-Glycans
                                   </NavDropdown.Item>}
-                                  {tool_support.gnome_glygen_oglycans === "yes" && glytoucan && <NavDropdown.Item href={"https://gnome.glyomics.org/restrictions/GlyGen_OGlycans.StructureBrowser.html?focus=" + glytoucan.glytoucan_ac} target="_blank" rel="noopener noreferrer">
+                                  {tool_support.gnome_glygen_oglycans === "yes" && glytoucan && <NavDropdown.Item href={"https://gnome.glyomics.org/restrictions/GlyGen_OGlycans.StructureBrowser.html?focus=" + glytoucan.glytoucan_ac} target="_blank" rel="noopener">
                                     GlyGen O-Glycans
                                   </NavDropdown.Item>}
-                                  {tool_support.gnome_glygen === "yes" && glytoucan && <NavDropdown.Item href={"http://gnome.glyomics.org/restrictions/GlyGen.StructureBrowser.html?focus=" + glytoucan.glytoucan_ac} target="_blank" rel="noopener noreferrer">
+                                  {tool_support.gnome_glygen === "yes" && glytoucan && <NavDropdown.Item href={"http://gnome.glyomics.org/restrictions/GlyGen.StructureBrowser.html?focus=" + glytoucan.glytoucan_ac} target="_blank" rel="noopener">
                                     GlyGen Glycans
                                   </NavDropdown.Item>}
                                 </NavDropdown>
@@ -2007,7 +2021,7 @@ const GlycanDetail = props => {
                               <a
                                 href={glytoucan.glytoucan_url}
                                 target="_blank"
-                                rel="noopener noreferrer"
+                                rel="noopener"
                               >
                                 {glytoucan.glytoucan_ac}
                               </a>
@@ -2105,7 +2119,7 @@ const GlycanDetail = props => {
                                         <a
                                           href={Formatclassification.type.url}
                                           target="_blank"
-                                          rel="noopener noreferrer"
+                                          rel="noopener"
                                         >
                                           &nbsp;{Formatclassification.type.name}
                                         </a>
@@ -2128,7 +2142,7 @@ const GlycanDetail = props => {
                                                     .url
                                                 }
                                                 target="_blank"
-                                                rel="noopener noreferrer"
+                                                rel="noopener"
                                               >
                                                 {
                                                   Formatclassification.subtype
@@ -2182,7 +2196,7 @@ const GlycanDetail = props => {
                               <a
                                 href={inchi_key.url}
                                 target="_blank"
-                                rel="noopener noreferrer"
+                                rel="noopener"
                               >
                                 {inchi_key.key}
                               </a>
@@ -2380,10 +2394,10 @@ const GlycanDetail = props => {
                               {structureUrl && <ThreeDViewer url={structureUrl} />}
                             </div>
                             <div className="text-muted mt-2">
-                              <strong><sup>1</sup></strong><span> 3D structure generated by <a href={structureExternalUrl} target="_blank" rel="noopener noreferrer">{structureType === "glycam" ? "GLYCAM" : "Glycoshape"}</a></span>
+                              <strong><sup>1</sup></strong><span> 3D structure generated by <a href={structureExternalUrl} target="_blank" rel="noopener">{structureType === "glycam" ? "GLYCAM" : "Glycoshape"}</a></span>
                             </div>
                             <div className="text-muted">
-                              <strong><sup>2</sup></strong><span> Displayed using <a href={"https://molstar.org/viewer-docs/"} target="_blank" rel="noopener noreferrer">Mol*</a></span>
+                              <strong><sup>2</sup></strong><span> Displayed using <a href={"https://molstar.org/viewer-docs/"} target="_blank" rel="noopener">Mol*</a></span>
                             </div>
                           </div>)
                           : (

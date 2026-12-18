@@ -821,7 +821,7 @@ const nodeTemplate = (node, options) => {
                                 <a
                                 href={recommendedName.url}
                                 target="_blank"
-                                rel="noopener noreferrer"
+                                rel="noopener"
                               >
                                 {diseaseId}
                               </a>
@@ -868,7 +868,7 @@ const nodeTemplate = (node, options) => {
                                                                     <a
                                                                       href={res.url}
                                                                       target="_blank"
-                                                                      rel="noopener noreferrer"
+                                                                      rel="noopener"
                                                                     >
                                                                       {res.id}
                                                                     </a>

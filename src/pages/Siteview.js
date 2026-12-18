@@ -33,6 +33,7 @@ import { logActivity } from "../data/logging";
 import DialogAlert from "../components/alert/DialogAlert";
 import { axiosError } from "../data/axiosError";
 import DetailTooltips from "../data/json/siteDetailTooltips.json";
+import SiteDara from "../data/json/siteData.json";
 import HelpTooltip from "../components/tooltip/HelpTooltip";
 import FeedbackWidget from "../components/FeedbackWidget";
 import PageLoader from "../components/load/PageLoader";
@@ -660,6 +661,23 @@ const Siteview = props => {
         ) : (
           "Not Reported"
         ),
+    },
+    {
+      dataField: "site_category",
+      text: "Category",
+      sort: true,
+      headerStyle: (colum, colIndex) => {
+        return {
+          backgroundColor: "#4B85B6",
+          color: "white",
+        };
+      },
+      formatter: (value, row) =>
+        value ? (
+          <span>
+            {SiteDara.siteCategory[row.site_category]}
+          </span>
+      ): ""
     },
     {
       dataField: "comment",

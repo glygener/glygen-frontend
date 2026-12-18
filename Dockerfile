@@ -10,7 +10,6 @@ COPY package.json /app/package.json
 COPY package-lock.json /app/package-lock.json
 RUN npm install --silent
 # RUN npm install react-scripts@3.4.0 -g --silent
-RUN npm install google-maps-react@2.0.6 --silent --legacy-peer-deps
 RUN npm install react-bootstrap-table-next@4.0.3 --silent --legacy-peer-deps
 RUN npm install react-bootstrap-table2-paginator@2.1.2 --silent --legacy-peer-deps
 RUN npm install react-bootstrap-table2-editor@1.4.0 --silent --legacy-peer-deps
@@ -64,7 +63,7 @@ COPY . /app
 RUN npm run build
 
 # production environment
-FROM nginx:1.22.1-alpine
+FROM nginx:1.31.11-alpine
 COPY --from=build /app/build /var/www
 COPY nginx.conf /etc/nginx/nginx.conf
 EXPOSE $PORT

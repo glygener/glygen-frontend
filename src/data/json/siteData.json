@@ -132,6 +132,12 @@
       "placeholder": "Peptide (eg : NPT)"
     }
   },
+  "siteCategory":{
+    "reported_with_glycan": "Reported with glycan",
+    "reported": "Reported",
+    "automatic_literature_mining": "Literature Minined",
+    "predicted": "Predicted"
+  },
   "tutorial": {
     "tabTitle": "Tutorial"
   }

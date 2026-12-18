@@ -99,7 +99,7 @@ const GlygenBadge = (props) => {
         <ul style={{ listStyle: "none", padding: "5px", margin: "0" }}>
           {props.expandList.map((value, index) => (
             <li key={index}>
-              {value.url ? <Link href={value.url} target="_blank" rel="noopener noreferrer">
+              {value.url ? <Link href={value.url} target="_blank" rel="noopener">
                 {value.id}
               </Link> : 
                 <span>{value.id}</span>

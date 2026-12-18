@@ -1,9 +1,147 @@
 [
     {
-        "id": "Q9DBE8",
-        "name": "Alg2",
+        "id": "Q8BGQ4",
+        "name": "Pomt2",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9UKY4",
+        "name": "POMT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8R2R1",
+        "name": "Pomt1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9Y6A1",
+        "name": "POMT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q14U74",
+        "name": "Pomt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q99PR0",
+        "name": "Pomt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A287BKQ3",
+        "name": "POMT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "E1BL72",
+        "name": "POMT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S2M9",
+        "name": "POMT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q8BYB9",
+        "name": "Poglut1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8NBL1",
+        "name": "POGLUT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q9JHP7",
+        "name": "Poglut2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q6UW63",
+        "name": "POGLUT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "G5E897",
+        "name": "Poglut3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q7Z4H8",
+        "name": "POGLUT3",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "G3V9D0",
+        "name": "Poglut1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q566E5",
+        "name": "Poglut3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A8I6AI78",
+        "name": "Poglut2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q5E9Q1",
+        "name": "POGLUT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SPB0",
+        "name": "POGLUT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q0VD36",
+        "name": "POGLUT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RLQ5",
+        "name": "POGLUT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1MGM6",
+        "name": "POGLUT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SV18",
+        "name": "POGLUT3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "Q9H553",
@@ -12,16 +150,34 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q9BYC5",
-        "name": "FUT8",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9WTS2",
-        "name": "Fut8",
+        "id": "Q9DBE8",
+        "name": "Alg2",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
+    },
+    {
+        "id": "G3V6U3",
+        "name": "Alg2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1SSE6",
+        "name": "ALG2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9T9B7",
+        "name": "ALG2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q7KWM5",
+        "name": "alg2",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
     },
     {
         "id": "P26572",
@@ -36,14 +192,44 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "O60512",
-        "name": "B4GALT3",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "Q09325",
+        "name": "Mgat1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q5E9I4",
+        "name": "MGAT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q0KKC2",
+        "name": "MGAT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "O60909",
         "name": "B4GALT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q91YY2",
+        "name": "B4galt3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9Z2Y2",
+        "name": "B4galt2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O60512",
+        "name": "B4GALT3",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -60,22 +246,118 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q91YY2",
+        "id": "Q6P768",
         "name": "B4galt3",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q9Z2Y2",
+        "id": "P80225",
+        "name": "B4galt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0ABK0LW81",
         "name": "B4galt2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q495W5",
-        "name": "FUT11",
+        "id": "P08037",
+        "name": "B4GALT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AIG3",
+        "name": "B4GALT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F6RJ53",
+        "name": "B4GALT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LDA7",
+        "name": "B4GALT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q5EA87",
+        "name": "B4GALT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S1A6",
+        "name": "B4GALT3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q10469",
+        "name": "MGAT2",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q921V5",
+        "name": "Mgat2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q09326",
+        "name": "Mgat2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "E1BB36",
+        "name": "MGAT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "O19071",
+        "name": "MGAT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9WTS2",
+        "name": "Fut8",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9BYC5",
+        "name": "FUT8",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q6EV76",
+        "name": "Fut8",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q9N0W2",
+        "name": "FUT8",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "P79282",
+        "name": "FUT8",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "Q5F2L2",
@@ -96,8 +378,56 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "O88819",
-        "name": "Fut9",
+        "id": "Q495W5",
+        "name": "FUT11",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q5F2L1",
+        "name": "Fut10",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q68FV3",
+        "name": "Fut11",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6A198",
+        "name": "FUT10",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287BS10",
+        "name": "FUT10",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9S1Q8",
+        "name": "FUT11",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287BIT3",
+        "name": "FUT11",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9Y231",
+        "name": "FUT9",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q11127",
+        "name": "Fut4",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -106,6 +436,18 @@
         "name": "FUT3",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q11128",
+        "name": "FUT5",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "O88819",
+        "name": "Fut9",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
     },
     {
         "id": "P22083",
@@ -120,34 +462,58 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q11127",
+        "id": "Q62994",
         "name": "Fut4",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q11128",
-        "name": "FUT5",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "Q99JB3",
+        "name": "Fut9",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q9Y231",
+        "id": "Q11126",
+        "name": "FUT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q8HZR3",
+        "name": "FUT4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A8W4FN42",
+        "name": "FUT4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F1MBS8",
+        "name": "FUT6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SBU3",
+        "name": "LOC100513844",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q8HZR2",
         "name": "FUT9",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
     },
     {
-        "id": "Q10469",
-        "name": "MGAT2",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q921V5",
-        "name": "Mgat2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "A0A4X1VHC3",
+        "name": "FUT9",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "P42867",
@@ -162,22 +528,28 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q8BML3",
-        "name": "Glt28d2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "F7EMK2",
+        "name": "Dpagt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q96F25",
-        "name": "ALG14",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "Q5EA65",
+        "name": "DPAGT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
     },
     {
-        "id": "Q9D081",
-        "name": "Alg14",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "F1SAH5",
+        "name": "DPAGT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "P0CD61",
+        "name": "alg7",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
     },
     {
         "id": "Q9D8C3",
@@ -192,10 +564,64 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q921Q3",
-        "name": "Alg1",
+        "id": "Q96F25",
+        "name": "ALG14",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8BML3",
+        "name": "Glt28d2",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9D081",
+        "name": "Alg14",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q6AY85",
+        "name": "Alg14",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q5I0K7",
+        "name": "Alg13",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A6H706",
+        "name": "ALG13",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "K7GR87",
+        "name": "ALG13",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q17QD5",
+        "name": "ALG14",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287ARB8",
+        "name": "ALG14",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q54G73",
+        "name": "ugt1",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
     },
     {
         "id": "Q9BT22",
@@ -204,14 +630,38 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q6L8S8",
-        "name": "B4galnt3",
+        "id": "Q921Q3",
+        "name": "Alg1",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q6L9W6",
-        "name": "B4GALNT3",
+        "id": "D4A5S6",
+        "name": "Alg1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1N2J7",
+        "name": "ALG1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RKX2",
+        "name": "ALG1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "P90522",
+        "name": "alg1",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
+    },
+    {
+        "id": "Q76KP1",
+        "name": "B4GALNT4",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -222,8 +672,62 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q76KP1",
+        "id": "Q6L9W6",
+        "name": "B4GALNT3",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q6L8S8",
+        "name": "B4galnt3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "D4A750",
+        "name": "B4galnt4",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1M021",
+        "name": "B4galnt3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1N0M7",
+        "name": "B4GALNT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AZV6",
+        "name": "B4GALNT3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "G3X7L4",
         "name": "B4GALNT4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A8W4F915",
+        "name": "B4GALNT4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q8BQ86",
+        "name": "Chst8",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9H2A9",
+        "name": "CHST8",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -240,160 +744,40 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q8BQ86",
+        "id": "F1M862",
+        "name": "Chst9",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0ABK0LZD4",
         "name": "Chst8",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q9H2A9",
+        "id": "C0LMH8",
         "name": "CHST8",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
     },
     {
-        "id": "Q09327",
-        "name": "MGAT3",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "A0A286ZI43",
+        "name": "CHST8",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
-        "id": "Q10470",
-        "name": "Mgat3",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "A0A3Q1MTD8",
+        "name": "CHST9",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
     },
     {
-        "id": "O09160",
-        "name": "Fut1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "P19526",
-        "name": "FUT1",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "P97353",
-        "name": "Sec1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q10981",
-        "name": "FUT2",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9JL27",
-        "name": "Fut2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q96EU7",
-        "name": "C1GALT1C1",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9JJ06",
-        "name": "C1galt1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q9JMG2",
-        "name": "C1galt1c1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q9NS00",
-        "name": "C1GALT1",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "O95395",
-        "name": "GCNT3",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "P97402",
-        "name": "Gcnt2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q02742",
-        "name": "GCNT1",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q09324",
-        "name": "Gcnt1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q5JCT0",
-        "name": "Gcnt3",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q8N0V5",
-        "name": "GCNT2",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "O43286",
-        "name": "B4GALT5",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "O60513",
-        "name": "B4GALT4",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9JJ04",
-        "name": "B4galt4",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q9JMK0",
-        "name": "B4galt5",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "E5D8G1",
-        "name": "Galntl6",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "G3X942",
-        "name": "Galnt9",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "O08832",
-        "name": "Galnt4",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "F1SBA1",
+        "name": "CHST9",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "O08912",
@@ -402,8 +786,14 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "P70419",
-        "name": "Galnt3",
+        "id": "Q10472",
+        "name": "GALNT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q6PB93",
+        "name": "Galnt2",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -414,10 +804,10 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q10472",
-        "name": "GALNT1",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "P70419",
+        "name": "Galnt3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
     },
     {
         "id": "Q14435",
@@ -426,50 +816,38 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q49A17",
-        "name": "GALNTL6",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q6IS24",
-        "name": "GALNT17",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q6P9A2",
-        "name": "GALNT18",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q6P9S7",
-        "name": "Galnt10",
+        "id": "O08832",
+        "name": "Galnt4",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q6PB93",
-        "name": "Galnt2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q7TT15",
-        "name": "Galnt17",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q7Z4T8",
-        "name": "GALNTL5",
+        "id": "Q8N4A0",
+        "name": "GALNT4",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8C102",
+        "name": "Galnt5",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
     },
     {
         "id": "Q7Z7M9",
         "name": "GALNT5",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8C7U7",
+        "name": "Galnt6",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8NCL4",
+        "name": "GALNT6",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -486,8 +864,38 @@
         "tax_name": "Homo sapiens"
     },
     {
+        "id": "G3X942",
+        "name": "Galnt9",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9HCQ5",
+        "name": "GALNT9",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q6P9S7",
+        "name": "Galnt10",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
         "id": "Q86SR1",
         "name": "GALNT10",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q921L8",
+        "name": "Galnt11",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8NCW6",
+        "name": "GALNT11",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -498,22 +906,10 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q8BVG5",
-        "name": "Galnt14",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q8C102",
-        "name": "Galnt5",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q8C7U7",
-        "name": "Galnt6",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "Q8IXK2",
+        "name": "GALNT12",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
     },
     {
         "id": "Q8CF93",
@@ -528,50 +924,8 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q8IXK2",
-        "name": "GALNT12",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q8K1B9",
-        "name": "Galnt18",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q8N3T1",
-        "name": "GALNT15",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q8N428",
-        "name": "GALNT16",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q8N4A0",
-        "name": "GALNT4",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q8NCL4",
-        "name": "GALNT6",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q8NCW6",
-        "name": "GALNT11",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q921L8",
-        "name": "Galnt11",
+        "id": "Q8BVG5",
+        "name": "Galnt14",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -582,10 +936,40 @@
         "tax_name": "Homo sapiens"
     },
     {
+        "id": "Q9JJ61",
+        "name": "Galnt16",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8N428",
+        "name": "GALNT16",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
         "id": "Q9D2N8",
         "name": "Galnt15",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8N3T1",
+        "name": "GALNT15",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8K1B9",
+        "name": "Galnt18",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q6P9A2",
+        "name": "GALNT18",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
     },
     {
         "id": "Q9D4M9",
@@ -594,16 +978,670 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q9HCQ5",
-        "name": "GALNT9",
+        "id": "Q7Z4T8",
+        "name": "GALNTL5",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q9JJ61",
-        "name": "Galnt16",
+        "id": "Q7TT15",
+        "name": "Galnt17",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q6IS24",
+        "name": "GALNT17",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "E5D8G1",
+        "name": "Galntl6",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q49A17",
+        "name": "GALNTL6",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "D3ZQA1",
+        "name": "Galnt9",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "D4A3A9",
+        "name": "Galnt15",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "O88422",
+        "name": "Galnt5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "D4A864",
+        "name": "Galnt6",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "D4A849",
+        "name": "Galnt12",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q925R7",
+        "name": "Galnt10",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q10473",
+        "name": "Galnt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6UE39",
+        "name": "Galnt13",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1LQN1",
+        "name": "Galnt16",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6P6V1",
+        "name": "Galnt11",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A6H9Z9",
+        "name": "Galnt14",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "D3ZFD2",
+        "name": "Galnt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A8I5ZYW6",
+        "name": "Galntl6",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q9R0C5",
+        "name": "Galnt7",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A6HLX8",
+        "name": "Galnt3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q5CD99",
+        "name": "Galnt17",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A8J8XFR5",
+        "name": "Galnt18",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6AYL7",
+        "name": "Galntl5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q07537",
+        "name": "GALNT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q29121",
+        "name": "GALNT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F1N554",
+        "name": "GALNT10",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RQC2",
+        "name": "GALNT10",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "E1BDW8",
+        "name": "GALNT11",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287B5N4",
+        "name": "GALNT11",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F1SSE9",
+        "name": "GALNT12",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q08DM9",
+        "name": "GALNT13",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AU55",
+        "name": "GALNT13",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9S1Y7",
+        "name": "GALNT14",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S3Y5",
+        "name": "GALNT14",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "E1BHN6",
+        "name": "GALNT15",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287ASH2",
+        "name": "GALNT15",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A6QLD9",
+        "name": "GALNTL1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S4B7",
+        "name": "GALNT16",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "E1B9U7",
+        "name": "GALNT17",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RJJ7",
+        "name": "GALNT17",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F6RJ62",
+        "name": "GALNT18",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S6W6",
+        "name": "GALNT18",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1M986",
+        "name": "GALNT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287A6N0",
+        "name": "GALNT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9S5W3",
+        "name": "GALNT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A4X1VPB2",
+        "name": "GALNT3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A5G2R0V1",
+        "name": "GALNT4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "E1BKQ9",
+        "name": "GALNT5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LCH7",
+        "name": "GALNT5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q5EA41",
+        "name": "GALNT6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287A7J0",
+        "name": "GALNT6",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1MN70",
+        "name": "GALNT7",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RIZ9",
+        "name": "GALNT7",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A287AIU3",
+        "name": "GALNT9",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "G3N0Q1",
+        "name": "GALNTL5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SSN3",
+        "name": "GALNTL5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9TS02",
+        "name": "GALNTL6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A4X1V6H3",
+        "name": "GALNTL6",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q10470",
+        "name": "Mgat3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q09327",
+        "name": "MGAT3",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q02527",
+        "name": "Mgat3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0AAA9S9Z3",
+        "name": "MGAT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AW36",
+        "name": "MGAT3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9JL27",
+        "name": "Fut2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "P19526",
+        "name": "FUT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "O09160",
+        "name": "Fut1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "P97353",
+        "name": "Sec1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q10981",
+        "name": "FUT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q10984",
+        "name": "Fut2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q10980",
+        "name": "Fut1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1MAG9",
+        "name": "Sec1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F6Q1T7",
+        "name": "FUT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q29043",
+        "name": "FUT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q28113",
+        "name": "FUT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q10982",
+        "name": "FUT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9TTY3",
+        "name": "SEC1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q9NS00",
+        "name": "C1GALT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q9JJ06",
+        "name": "C1galt1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9JMG2",
+        "name": "C1galt1c1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q96EU7",
+        "name": "C1GALT1C1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q499P3",
+        "name": "C1galt1c1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q9JJ05",
+        "name": "C1galt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q0VC84",
+        "name": "C1GALT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A5G2QHX1",
+        "name": "C1GALT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q3SX46",
+        "name": "C1GALT1C1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RUC2",
+        "name": "C1GALT1C1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q09324",
+        "name": "Gcnt1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q02742",
+        "name": "GCNT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "P97402",
+        "name": "Gcnt2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8N0V5",
+        "name": "GCNT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q5JCT0",
+        "name": "Gcnt3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O95395",
+        "name": "GCNT3",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8CH87",
+        "name": "Gcnt3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6T5E0",
+        "name": "Gcnt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q64165",
+        "name": "Gcnt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q92180",
+        "name": "GCNT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SIN0",
+        "name": "GCNT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1N1F3",
+        "name": "GCNT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287BBU6",
+        "name": "GCNT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q7YQE1",
+        "name": "GCNT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S070",
+        "name": "GCNT3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9JMK0",
+        "name": "B4galt5",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O43286",
+        "name": "B4GALT5",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q9JJ04",
+        "name": "B4galt4",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O60513",
+        "name": "B4GALT4",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "A0A0G2K3K5",
+        "name": "B4galt5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q66HH1",
+        "name": "B4galt4",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F6RH18",
+        "name": "B4GALT4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SPA3",
+        "name": "B4GALT4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9T0M7",
+        "name": "B4GALT5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A1S6M251",
+        "name": "B4GALT5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "Q8K2A8",
@@ -618,16 +1656,64 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q9D306",
-        "name": "Mgat4c",
+        "id": "F1M8K7",
+        "name": "Alg3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F6QW25",
+        "name": "ALG3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LQI7",
+        "name": "ALG3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q55F69",
+        "name": "alg3",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
+    },
+    {
+        "id": "Q8VDB2",
+        "name": "Alg12",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q9UBM8",
-        "name": "MGAT4C",
+        "id": "Q9BV10",
+        "name": "ALG12",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "B1WBY3",
+        "name": "Alg12",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A5PJJ2",
+        "name": "ALG12",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RXR3",
+        "name": "ALG12",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q55FZ9",
+        "name": "alg12",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
     },
     {
         "id": "Q3USF0",
@@ -642,38 +1728,20 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "P70277",
-        "name": "St6galnac2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "D3ZC66",
+        "name": "B3gnt6",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q8NDV1",
-        "name": "ST6GALNAC3",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "F1MGN7",
+        "name": "B3GNT6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
     },
     {
-        "id": "Q969X2",
-        "name": "ST6GALNAC6",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9BVH7",
-        "name": "ST6GALNAC5",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9H4F1",
-        "name": "ST6GALNAC4",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9JM95",
-        "name": "St6galnac6",
+        "id": "Q9QZ39",
+        "name": "St6galnac1",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -684,20 +1752,8 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q9QYJ1",
-        "name": "St6galnac5",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q9QZ39",
-        "name": "St6galnac1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q9R2B6",
-        "name": "St6galnac4",
+        "id": "P70277",
+        "name": "St6galnac2",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -714,6 +1770,156 @@
         "tax_name": "Mus musculus"
     },
     {
+        "id": "Q8NDV1",
+        "name": "ST6GALNAC3",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q9R2B6",
+        "name": "St6galnac4",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9H4F1",
+        "name": "ST6GALNAC4",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q9QYJ1",
+        "name": "St6galnac5",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9BVH7",
+        "name": "ST6GALNAC5",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q9JM95",
+        "name": "St6galnac6",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q969X2",
+        "name": "ST6GALNAC6",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q64686",
+        "name": "St6galnac3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "G3V9C4",
+        "name": "St6galnac1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6ZXY9",
+        "name": "St6galnac5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A8J8XJY2",
+        "name": "St6galnac4",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0ABK0LQS8",
+        "name": "St6galnac6",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A8I6A9Z9",
+        "name": "St6galnac2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1N6V7",
+        "name": "ST6GALNAC1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RZ66",
+        "name": "ST6GALNAC1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1LRX1",
+        "name": "ST6GALNAC2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "G3N3B2",
+        "name": "ST6GALNAC4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RWP7",
+        "name": "ST6GALNAC2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1N3L6",
+        "name": "ST6GALNAC3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LS82",
+        "name": "ST6GALNAC3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F6PZ23",
+        "name": "ST6GALNAC4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F1MXN8",
+        "name": "ST6GALNAC5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287ACU7",
+        "name": "ST6GALNAC5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q08E15",
+        "name": "ST6GALNAC6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RS05",
+        "name": "ST6GALNAC6",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
         "id": "P16442",
         "name": "ABO",
         "tax_common_name": "Human",
@@ -726,16 +1932,16 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q812F8",
-        "name": "Mgat4b",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "Q9ET32",
+        "name": "Abo",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q812G0",
-        "name": "Mgat4a",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "A0AAA9S1H3",
+        "name": "ABO",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
     },
     {
         "id": "Q9UM21",
@@ -744,8 +1950,98 @@
         "tax_name": "Homo sapiens"
     },
     {
+        "id": "Q812G0",
+        "name": "Mgat4a",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9D306",
+        "name": "Mgat4c",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9UBM8",
+        "name": "MGAT4C",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q812F8",
+        "name": "Mgat4b",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
         "id": "Q9UQ53",
         "name": "MGAT4B",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q5M854",
+        "name": "Mgat4a",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0ABK0LZR9",
+        "name": "Mgat4c",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "B2GV39",
+        "name": "Mgat4b",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "O77836",
+        "name": "MGAT4A",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287BE04",
+        "name": "MGAT4A",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAF6DMH2",
+        "name": "MGAT4B",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S444",
+        "name": "MGAT4B",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "E1BNB2",
+        "name": "MGAT4C",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q6ITT3",
+        "name": "MGAT4C",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q765H6",
+        "name": "Mgat5b",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q3V5L5",
+        "name": "MGAT5B",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -756,26 +2052,56 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q3V5L5",
-        "name": "MGAT5B",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q765H6",
-        "name": "Mgat5b",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
         "id": "Q8R4G6",
         "name": "Mgat5",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q1RLK6",
-        "name": "B3gnt4",
+        "id": "A0A8I5ZTQ1",
+        "name": "Mgat5b",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q08834",
+        "name": "Mgat5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A3Q1MCW8",
+        "name": "MGAT5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A4X1ST51",
+        "name": "MGAT5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9S5A7",
+        "name": "MGAT5B",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RZ69",
+        "name": "MGAT5B",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q8R3I9",
+        "name": "B3gnt8",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9Z222",
+        "name": "B3gnt2",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -786,14 +2112,26 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q8BGY6",
-        "name": "B3gnt5",
+        "id": "Q9NY97",
+        "name": "B3GNT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q1RLK6",
+        "name": "B3gnt4",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q8R3I9",
-        "name": "B3gnt8",
+        "id": "Q9C0J1",
+        "name": "B3GNT4",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8BGY6",
+        "name": "B3gnt5",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -804,46 +2142,88 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q9C0J1",
-        "name": "B3GNT4",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9NY97",
-        "name": "B3GNT2",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "Q9Z222",
+        "id": "D3ZEF9",
         "name": "B3gnt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0ABK0LUZ3",
+        "name": "B3gnt4",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q99NB2",
+        "name": "B3gnt5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "D3ZE36",
+        "name": "B3gnt8",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A7YY64",
+        "name": "B3GNT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SIW5",
+        "name": "B3GNT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F1MSS4",
+        "name": "B3GNT4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LK83",
+        "name": "B3GNT4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9TA32",
+        "name": "B3GNT5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q864U8",
+        "name": "B3GNT5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q0VC83",
+        "name": "B3GNT8",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A286ZLM1",
+        "name": "B3GNT8",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q54BB7",
+        "name": "fut9",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
+    },
+    {
+        "id": "Q11131",
+        "name": "Fut7",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
-    },
-    {
-        "id": "P23336",
-        "name": "Ggta1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q3V1N9",
-        "name": "A3galt2",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
-        "id": "Q4G0N0",
-        "name": "GGTA1",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
-    },
-    {
-        "id": "U3KPV4",
-        "name": "A3GALT2",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
     },
     {
         "id": "Q11130",
@@ -852,10 +2232,22 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q11131",
+        "id": "Q712G6",
         "name": "Fut7",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "G3MZR2",
+        "name": "FUT7",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287B633",
+        "name": "FUT7",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "P54751",
@@ -870,6 +2262,24 @@
         "tax_name": "Homo sapiens"
     },
     {
+        "id": "A0A1W2Q5Z7",
+        "name": "St3gal1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0AAF6DLT4",
+        "name": "ST3GAL1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q02745",
+        "name": "ST3GAL1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
         "id": "Q5JCS9",
         "name": "B3gnt3",
         "tax_common_name": "Mouse",
@@ -882,16 +2292,94 @@
         "tax_name": "Homo sapiens"
     },
     {
+        "id": "A0ABK0LB36",
+        "name": "B3gnt3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A4IFK5",
+        "name": "B3GNT3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A8D1NRV6",
+        "name": "B3GNT3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q91ZW2",
+        "name": "Pofut1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9H488",
+        "name": "POFUT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8VHI3",
+        "name": "Pofut2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9Y2G5",
+        "name": "POFUT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q6EV70",
+        "name": "Pofut1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "D3ZUN5",
+        "name": "Pofut2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A3Q1MQ73",
+        "name": "POFUT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q00P49",
+        "name": "POFUT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0ABI0P7D0",
+        "name": "POFUT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SG35",
+        "name": "POFUT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
         "id": "P15907",
         "name": "ST6GAL1",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q64685",
-        "name": "St6gal1",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "Q96JF0",
+        "name": "ST6GAL2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
     },
     {
         "id": "Q76K27",
@@ -900,10 +2388,46 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q96JF0",
+        "id": "Q64685",
+        "name": "St6gal1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q701R3",
+        "name": "St6gal2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "P13721",
+        "name": "St6gal1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1MHF1",
+        "name": "ST6GAL1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A286ZSQ8",
+        "name": "ST6GAL1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A5D7T4",
         "name": "ST6GAL2",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A480E8L5",
+        "name": "ST6GAL2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "Q2TAA5",
@@ -918,16 +2442,28 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q8VDB2",
-        "name": "Alg12",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "D3ZCQ2",
+        "name": "Alg11",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "Q9BV10",
-        "name": "ALG12",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "A0AAA9T257",
+        "name": "ALG11",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RMC7",
+        "name": "ALG11",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q54DM9",
+        "name": "alg11",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
     },
     {
         "id": "Q8VDI9",
@@ -942,10 +2478,52 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "P97325",
-        "name": "St3gal3",
+        "id": "A0ABK0LJG1",
+        "name": "Alg9",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1SUZ6",
+        "name": "ALG9",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q54WW9",
+        "name": "alg9",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
+    },
+    {
+        "id": "Q8NAT1",
+        "name": "POMGNT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8BW41",
+        "name": "Pomgnt2",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q5NDF0",
+        "name": "Pomgnt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q5NDF2",
+        "name": "POMGNT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SRD5",
+        "name": "POMGNT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "Q11203",
@@ -960,20 +2538,86 @@
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "Q8VIB3",
-        "name": "St3gal6",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
-    },
-    {
         "id": "Q91Y74",
         "name": "St3gal4",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
+        "id": "Q8VIB3",
+        "name": "St3gal6",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
         "id": "Q9Y274",
         "name": "ST3GAL6",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "P97325",
+        "name": "St3gal3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "P61943",
+        "name": "St3gal6",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q02734",
+        "name": "St3gal3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "P61131",
+        "name": "St3gal4",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0AAA9RZZ9",
+        "name": "ST3GAL3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q70D54",
+        "name": "ST3GAL3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9TT54",
+        "name": "ST3GAL4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AWN7",
+        "name": "ST3GAL4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q6H8M7",
+        "name": "ST3GAL6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AMU7",
+        "name": "ST3GAL6",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9Y2C3",
+        "name": "B3GALT5",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -996,16 +2640,40 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q9Y2C3",
-        "name": "B3GALT5",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "id": "D4AB20",
+        "name": "B3galt5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     },
     {
-        "id": "O88829",
-        "name": "St3gal5",
-        "tax_common_name": "Mouse",
-        "tax_name": "Mus musculus"
+        "id": "A0ABK0LFV5",
+        "name": "B3galt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q3T0R9",
+        "name": "B3GALT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SAB1",
+        "name": "B3GALT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9TYT3",
+        "name": "B3GALT5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287BQL8",
+        "name": "B3GALT5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "Q11204",
@@ -1020,22 +2688,118 @@
         "tax_name": "Homo sapiens"
     },
     {
+        "id": "O88829",
+        "name": "St3gal5",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
         "id": "Q9UNP4",
         "name": "ST3GAL5",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
     {
-        "id": "O54904",
-        "name": "B3galt1",
+        "id": "Q68G12",
+        "name": "St3gal5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q11205",
+        "name": "St3gal2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6H8M9",
+        "name": "ST3GAL2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287A537",
+        "name": "ST3GAL2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q70D51",
+        "name": "ST3GAL5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287BK78",
+        "name": "ST3GAL5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q91X88",
+        "name": "Pomgnt1",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
-        "id": "O96024",
-        "name": "B3GALT4",
+        "id": "Q8WZA1",
+        "name": "POMGNT1",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q5XIN7",
+        "name": "Pomgnt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q5EAB6",
+        "name": "POMGNT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1S3V2",
+        "name": "POMGNT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9H5K3",
+        "name": "POMK",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q3TUA9",
+        "name": "Pomk",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q4V8A9",
+        "name": "Pomk",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1MUZ2",
+        "name": "POMK",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AB08",
+        "name": "POMK",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "O54904",
+        "name": "B3galt1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
     },
     {
         "id": "Q9Y5Z6",
@@ -1050,6 +2814,48 @@
         "tax_name": "Mus musculus"
     },
     {
+        "id": "O96024",
+        "name": "B3GALT4",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "O88178",
+        "name": "B3galt4",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "D3ZPD8",
+        "name": "B3galt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0AAA9TBP1",
+        "name": "B3GALT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287B819",
+        "name": "B3GALT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q2HJA3",
+        "name": "B3GALT4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RZT4",
+        "name": "B3GALT4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
         "id": "Q3TAE8",
         "name": "Alg6",
         "tax_common_name": "Mouse",
@@ -1060,6 +2866,66 @@
         "name": "ALG6",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q3T1L5",
+        "name": "Alg6",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F6QF86",
+        "name": "ALG6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A8D1M5U4",
+        "name": "ALG6",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q54QG6",
+        "name": "alg6",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
+    },
+    {
+        "id": "Q54MP1",
+        "name": "gpt1",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
+    },
+    {
+        "id": "Q3T906",
+        "name": "GNPTAB",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q69ZN6",
+        "name": "Gnptab",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "A0ABK0LSP2",
+        "name": "Gnptab",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A3Q1LL10",
+        "name": "GNPTAB",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A5G2QVS8",
+        "name": "GNPTAB",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
     },
     {
         "id": "Q14BT6",
@@ -1074,6 +2940,360 @@
         "tax_name": "Homo sapiens"
     },
     {
+        "id": "D3ZG90",
+        "name": "A4gnt",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0ABI0P2M0",
+        "name": "A4GNT",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LSM2",
+        "name": "A4GNT",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "O09010",
+        "name": "Lfng",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8NES3",
+        "name": "LFNG",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "O09008",
+        "name": "Mfng",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O00587",
+        "name": "MFNG",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "O09009",
+        "name": "Rfng",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9Y644",
+        "name": "RFNG",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q924T4",
+        "name": "Lfng",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q9R1U9",
+        "name": "Rfng",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "G3V725",
+        "name": "Mfng",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q2KJ92",
+        "name": "LFNG",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RI57",
+        "name": "LFNG",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9SC75",
+        "name": "MFNG",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LAN4",
+        "name": "MFNG",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "F1MQG2",
+        "name": "RFNG",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A286ZQY8",
+        "name": "RFNG",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q92185",
+        "name": "ST8SIA1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q64687",
+        "name": "St8sia1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O35696",
+        "name": "St8sia2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q92186",
+        "name": "ST8SIA2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q64689",
+        "name": "St8sia3",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O43173",
+        "name": "ST8SIA3",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q64692",
+        "name": "St8sia4",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q92187",
+        "name": "ST8SIA4",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "P70126",
+        "name": "St8sia5",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O15466",
+        "name": "ST8SIA5",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8K4T1",
+        "name": "St8sia6",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "P61647",
+        "name": "ST8SIA6",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "G3V7T2",
+        "name": "St8sia1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q07977",
+        "name": "St8sia2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "G3V8D0",
+        "name": "St8sia3",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A1KQY6",
+        "name": "St8sia4",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6ZXC8",
+        "name": "St8sia5",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A6JM47",
+        "name": "St8sia6",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6ZXD2",
+        "name": "ST8SIA1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287ARB7",
+        "name": "ST8SIA1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9RZE3",
+        "name": "ST8SIA2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "M1FW61",
+        "name": "ST8SIA2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1LZS9",
+        "name": "ST8SIA3",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287A2J7",
+        "name": "ST8SIA3",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q6ZXC9",
+        "name": "ST8SIA4",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287BAR8",
+        "name": "ST8SIA4",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1LSD7",
+        "name": "ST8SIA5",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A8W4FIM2",
+        "name": "ST8SIA5",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9TQF6",
+        "name": "ST8SIA6",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RWB6",
+        "name": "ST8SIA6",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9CW73",
+        "name": "B3gat1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9P2W7",
+        "name": "B3GAT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "P59270",
+        "name": "B3gat2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q9NPZ5",
+        "name": "B3GAT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q9Z137",
+        "name": "B3gat2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "O35789",
+        "name": "B3gat1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F1MQ60",
+        "name": "B3GAT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A286ZTI9",
+        "name": "B3GAT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0AAA9SHR9",
+        "name": "B3GAT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3LR31",
+        "name": "B3GAT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q09200",
+        "name": "B4galnt1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
         "id": "Q00973",
         "name": "B4GALNT1",
         "tax_common_name": "Human",
@@ -1086,14 +3306,260 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q09200",
+        "id": "Q8NHY0",
+        "name": "B4GALNT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q10468",
         "name": "B4galnt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0ABK0LW37",
+        "name": "B4galnt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A5PJP7",
+        "name": "B4GALNT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287ACM0",
+        "name": "B4GALNT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3Q1NNN5",
+        "name": "B4GALNT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A5G2R5R4",
+        "name": "B4GALNT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q3UHH8",
+        "name": "Gxylt1",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q8NHY0",
-        "name": "B4GALNT2",
+        "id": "Q4G148",
+        "name": "GXYLT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q810K9",
+        "name": "Gxylt2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "A0PJZ3",
+        "name": "GXYLT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "D4A275",
+        "name": "Gxylt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q6GX83",
+        "name": "Gxylt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0A3Q1LRP0",
+        "name": "GXYLT1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287A1D3",
+        "name": "GXYLT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "G3N2G4",
+        "name": "GXYLT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SFM8",
+        "name": "GXYLT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q8CGY8",
+        "name": "Ogt",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O15294",
+        "name": "OGT",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8BYW9",
+        "name": "Eogt",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q5NDL2",
+        "name": "EOGT",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "P56558",
+        "name": "Ogt",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q5NDL0",
+        "name": "Eogt",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0JND3",
+        "name": "EOGT",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1SFQ3",
+        "name": "EOGT",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "A0A3S5ZPK0",
+        "name": "OGT",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "Q27HV0",
+        "name": "OGT",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q6PGK7",
+        "name": "Chst10",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "O43529",
+        "name": "CHST10",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "O54702",
+        "name": "Chst10",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F6PRF2",
+        "name": "CHST10",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287A2S8",
+        "name": "CHST10",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q8BHT6",
+        "name": "B3glct",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q6Y288",
+        "name": "B3GLCT",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "A0ABK0LW29",
+        "name": "B3glct",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "A0AAA9TL60",
+        "name": "B3GLCT",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "F1RSS9",
+        "name": "B3GLCT",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "P23336",
+        "name": "Ggta1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q4G0N0",
+        "name": "GGTA1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q3L7M0",
+        "name": "Ggta1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "P14769",
+        "name": "GGTA1",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "P50127",
+        "name": "GGTA1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q9BVK2",
+        "name": "ALG8",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
     },
@@ -1104,14 +3570,32 @@
         "tax_name": "Mus musculus"
     },
     {
-        "id": "Q9BVK2",
+        "id": "E9PT91",
+        "name": "Alg8",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q0P5D9",
         "name": "ALG8",
-        "tax_common_name": "Human",
-        "tax_name": "Homo sapiens"
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "I3L8Z7",
+        "name": "ALG8",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q554E2",
+        "name": "alg8",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
     },
     {
         "id": "Q3UGP8",
-        "name": "Alg10b",
+        "name": "Alg10",
         "tax_common_name": "Mouse",
         "tax_name": "Mus musculus"
     },
@@ -1120,5 +3604,101 @@
         "name": "ALG10",
         "tax_common_name": "Human",
         "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q5I7T1",
+        "name": "ALG10B",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "O88788",
+        "name": "Alg10",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q54Z56",
+        "name": "alg10",
+        "tax_common_name": "Social amoeba",
+        "tax_name": "Dictyostelium discoideum"
+    },
+    {
+        "id": "Q3U4G3",
+        "name": "Xxylt1",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "Q8NBI6",
+        "name": "XXYLT1",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "D4ADL7",
+        "name": "Xxylt1",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "Q1RMU6",
+        "name": "C1H3ORF21",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A286ZM39",
+        "name": "XXYLT1",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q8NCR0",
+        "name": "B3GALNT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "Q8BG28",
+        "name": "B3galnt2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "A6K9D8",
+        "name": "B3galnt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
+    },
+    {
+        "id": "F6S012",
+        "name": "B3GALNT2",
+        "tax_common_name": "Bovine",
+        "tax_name": "Bos taurus"
+    },
+    {
+        "id": "A0A287AH62",
+        "name": "B3GALNT2",
+        "tax_common_name": "Pig",
+        "tax_name": "Sus scrofa"
+    },
+    {
+        "id": "Q3V1N9",
+        "name": "A3galt2",
+        "tax_common_name": "Mouse",
+        "tax_name": "Mus musculus"
+    },
+    {
+        "id": "U3KPV4",
+        "name": "A3GALT2",
+        "tax_common_name": "Human",
+        "tax_name": "Homo sapiens"
+    },
+    {
+        "id": "A0A4Z3",
+        "name": "A3galt2",
+        "tax_common_name": "Rat",
+        "tax_name": "Rattus norvegicus"
     }
 ]

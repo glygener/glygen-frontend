@@ -546,7 +546,7 @@ const BiomarkerDetail = (props) => {
         <ul style={{ marginLeft: "-40px" }}>
           <ul>
             {row && row.specimen && row.specimen.map(obj => (
-              <li>{obj.name} ({obj.namespace}: <a href={obj.url} target="_blank" rel="noopener noreferrer">{obj.id}</a>)</li>
+              <li>{obj.name} ({obj.namespace}: <a href={obj.url} target="_blank" rel="noopener">{obj.id}</a>)</li>
             ))}
           </ul>
         </ul>
@@ -643,7 +643,7 @@ const BiomarkerDetail = (props) => {
         <ul style={{ marginLeft: "-40px" }}>
           <ul>
             {row && row.specimen && row.specimen.map(obj => (
-              <li>{obj.name} ({obj.namespace}: <a href={obj.url} target="_blank" rel="noopener noreferrer">{obj.id}</a>)</li>
+              <li>{obj.name} ({obj.namespace}: <a href={obj.url} target="_blank" rel="noopener">{obj.id}</a>)</li>
             ))}
           </ul>
         </ul>
@@ -712,7 +712,7 @@ const BiomarkerDetail = (props) => {
       formatter: (value, row) => (
         <>
           <LineTooltip text="View glycan details">
-            <Link to={routeConstants.glycanDetail + row.assessed_biomarker_entity_id}>{row.assessed_biomarker_entity_id}</Link>
+            <Link to={routeConstants.motifDetail + row.assessed_biomarker_entity_id}>{row.assessed_biomarker_entity_id}</Link>
           </LineTooltip>
         </>
       ),
@@ -730,7 +730,7 @@ const BiomarkerDetail = (props) => {
         <ul style={{ marginLeft: "-40px" }}>
           <ul>
             {row && row.specimen && row.specimen.map(obj => (
-              <li>{obj.name} ({obj.namespace}: <a href={obj.url} target="_blank" rel="noopener noreferrer">{obj.id}</a>)</li>
+              <li>{obj.name} ({obj.namespace}: <a href={obj.url} target="_blank" rel="noopener">{obj.id}</a>)</li>
             ))}
           </ul>
         </ul>
@@ -901,13 +901,13 @@ const BiomarkerDetail = (props) => {
                           <>
                             <div>
                               <strong>{biomarkerStrings.biomarker_id.name}: </strong>{" "}
-                              <a href={"https://biomarkerkb.org/biomarker/" + biomarkerId} target="_blank" rel="noopener noreferrer">
+                              <a href={"https://biomarkerkb.org/biomarker/" + biomarkerId} target="_blank" rel="noopener">
                                 {biomarkerId}
                               </a>
                             </div>
                             {biomarkerCanonicalId && <div>
                               <strong>{biomarkerStrings.biomarker_canonical_id.name}: </strong>{" "}
-                              <a href={"https://biomarkerkb.org/canonical/" + biomarkerCanonicalId} target="_blank" rel="noopener noreferrer">
+                              <a href={"https://biomarkerkb.org/canonical/" + biomarkerCanonicalId} target="_blank" rel="noopener">
                                 {biomarkerCanonicalId}
                               </a>
                             </div>}
@@ -1228,7 +1228,7 @@ const BiomarkerDetail = (props) => {
                                           <a
                                             href={thisExposureAgent.recommended_name.url}
                                             target="_blank"
-                                            rel="noopener noreferrer"
+                                            rel="noopener"
                                           >
                                             {thisExposureAgent.recommended_name.id}
                                           </a>

@@ -607,13 +607,13 @@ const MotifDetail = (props) => {
                             </p>
                             <div>
                               <strong>{motifStrings.motif_id.name}: </strong>
-                              <a href={motif.url} target="_blank" rel="noopener noreferrer">
+                              <a href={motif.url} target="_blank" rel="noopener">
                                 {motif.accession}
                               </a>
                             </div>
                             <div>
                               <strong>{motifStrings.motif_name.name}: </strong>
-                              <a href={motif.url} target="_blank" rel="noopener noreferrer">
+                              <a href={motif.url} target="_blank" rel="noopener">
                                 {motifName}
                               </a>
                             </div>
@@ -632,7 +632,7 @@ const MotifDetail = (props) => {
                                             <a
                                               href={motif.url}
                                               target="_blank"
-                                              rel="noopener noreferrer"
+                                              rel="noopener"
                                             >
                                               {synonym}
                                             </a>
@@ -673,7 +673,7 @@ const MotifDetail = (props) => {
                                   <a
                                     href={Formatclassification.type.url}
                                     target="_blank"
-                                    rel="noopener noreferrer"
+                                    rel="noopener"
                                   >
                                     {Formatclassification.type.name}
                                   </a>
@@ -681,7 +681,7 @@ const MotifDetail = (props) => {
                                   <a
                                     href={Formatclassification.subtype.url}
                                     target="_blank"
-                                    rel="noopener noreferrer"
+                                    rel="noopener"
                                   >
                                     {Formatclassification.subtype.name}
                                   </a>
@@ -703,7 +703,7 @@ const MotifDetail = (props) => {
                                         <a
                                           href={keywords.url}
                                           target="_blank"
-                                          rel="noopener noreferrer"
+                                          rel="noopener"
                                         >
                                           {keywords.label}
                                         </a>
@@ -734,7 +734,7 @@ const MotifDetail = (props) => {
                           {motifDictionary && motifDictionary.term ? (
                             <>
                               <strong>{motifStrings.glycan_structure_dictionary.name}: </strong>
-                              {motifDictionary.url ? (<a href={motifDictionary.url} target="_blank" rel="noopener noreferrer">
+                              {motifDictionary.url ? (<a href={motifDictionary.url} target="_blank" rel="noopener">
                               {motifDictionary.term}
                               </a>) : (<>{motifDictionary.term}</>)}
                             </>

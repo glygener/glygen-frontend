@@ -196,6 +196,10 @@
   "ignore" : true,
   "url" : "https://en.wikipedia.org/wiki/Methyl_group"
 }, {
+    "id": "aldi",
+    "name": "Alditol",
+    "children": []
+}, {
   "name" : "Unknown modification",
   "id" : "X",
   "ignore" : true
